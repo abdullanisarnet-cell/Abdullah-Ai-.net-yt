@@ -1,0 +1,1972 @@
+<!doctype html>
+<html lang="ur">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Abdullah AI Net — Artificial Intelligence, AI Tools, Technology Tutorials, Digital Resources aur useful downloads aik hi jagah.">
+<link rel="icon" href="data:,">
+<title>Abdullah AI Net</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#04070f; --bg2:#070d1d; --panel:#0a1226; --panel2:#0d1730; --line:rgba(96,165,250,.16);
+  --text:#eaf2ff; --muted:#9db4d6; --faint:#6d84a8;
+  --accent:#22d3ee; --accent2:#3b82f6; --accent3:#818cf8;
+  --grad:linear-gradient(120deg,var(--accent2),var(--accent));
+  --danger:#f87171; --ok:#34d399; --warn:#fbbf24;
+  --r:16px; --shadow:0 18px 44px rgba(0,0,0,.45);
+  --side:248px; --head:68px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-size:16px;line-height:1.6;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-2;background:
+  radial-gradient(900px 520px at 85% -10%,rgba(34,211,238,.14),transparent 60%),
+  radial-gradient(800px 500px at -10% 30%,rgba(59,130,246,.12),transparent 60%),
+  linear-gradient(180deg,var(--bg2),var(--bg) 420px)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.5;
+  background-image:linear-gradient(rgba(96,165,250,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(96,165,250,.045) 1px,transparent 1px);
+  background-size:44px 44px;mask-image:linear-gradient(180deg,#000 0,transparent 560px)}
+h1,h2,h3,h4{font-family:Sora,"Plus Jakarta Sans",sans-serif;line-height:1.22;margin:0}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+::selection{background:rgba(34,211,238,.35)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{max-width:1440px;margin:0 auto;padding:0 28px}
+.ic{width:20px;height:20px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ic.sm{width:16px;height:16px}.ic.lg{width:26px;height:26px}
+
+/* ---------- Header ---------- */
+header.top{position:sticky;top:0;z-index:60;background:rgba(5,9,20,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top-in{display:flex;align-items:center;gap:18px;height:var(--head);max-width:1440px;margin:0 auto;padding:0 28px}
+.brand{display:flex;align-items:center;gap:12px;min-width:0;flex:none}
+.avatar{width:44px;height:44px;border-radius:50%;flex:none;display:grid;place-items:center;font-family:Sora;font-weight:800;font-size:20px;color:#04101f;
+  background:var(--grad);box-shadow:0 0 0 2px rgba(34,211,238,.45),0 0 22px rgba(34,211,238,.45);overflow:hidden}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.brand b{font-family:Sora;font-size:20px;letter-spacing:.2px;white-space:nowrap}
+.brand b span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav.main{display:flex;align-items:center;gap:2px;margin-left:auto}
+nav.main>a,.navdrop>button{position:relative;padding:9px 11px;border-radius:10px;font-weight:600;font-size:14.5px;color:var(--muted);background:none;border:0;white-space:nowrap;transition:.2s}
+nav.main>a:hover,.navdrop>button:hover{color:#fff;background:rgba(59,130,246,.12)}
+nav.main>a.on{color:#fff}
+nav.main>a.on::after{content:"";position:absolute;left:11px;right:11px;bottom:3px;height:2.5px;border-radius:3px;background:var(--grad);box-shadow:0 0 10px rgba(34,211,238,.8)}
+.navdrop{position:relative}
+.navdrop .menu{position:absolute;top:calc(100% + 8px);left:0;min-width:210px;background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:8px;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transform:translateY(6px);transition:.2s;z-index:70}
+.navdrop:hover .menu,.navdrop:focus-within .menu{opacity:1;visibility:visible;transform:none}
+.navdrop .menu a{display:flex;gap:10px;align-items:center;padding:9px 11px;border-radius:9px;font-size:14px;font-weight:600;color:var(--muted)}
+.navdrop .menu a:hover{background:rgba(59,130,246,.14);color:#fff}
+.searchbox{display:flex;align-items:center;gap:8px;background:rgba(13,23,48,.85);border:1px solid var(--line);border-radius:999px;padding:0 6px 0 14px;height:42px;flex:none;transition:.2s}
+.searchbox:focus-within{border-color:rgba(34,211,238,.6);box-shadow:0 0 0 3px rgba(34,211,238,.15)}
+.searchbox input{background:none;border:0;outline:0;width:150px;font-size:14px;color:var(--text)}
+.searchbox input::placeholder{color:var(--faint)}
+.searchbox button{width:32px;height:32px;border-radius:50%;border:0;background:var(--grad);color:#04101f;display:grid;place-items:center}
+.burger{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--panel);place-items:center;flex:none}
+.side-toggle{width:40px;height:40px;border-radius:11px;border:1px solid var(--line);background:var(--panel);display:grid;place-items:center;flex:none;color:var(--muted)}
+.side-toggle:hover{color:#fff;border-color:rgba(34,211,238,.5)}
+
+/* ---------- Layout / sidebar ---------- */
+.shell{display:flex;max-width:1440px;margin:0 auto;align-items:flex-start}
+aside.side{width:var(--side);flex:none;position:sticky;top:var(--head);height:calc(100dvh - var(--head));overflow-y:auto;padding:22px 14px 30px;transition:margin .3s,opacity .3s;scrollbar-width:thin}
+body.side-hidden aside.side{margin-left:calc(-1 * var(--side));opacity:0;pointer-events:none}
+.side h4{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin:18px 12px 8px}
+.side h4:first-child{margin-top:0}
+.side a{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:11px;font-weight:600;font-size:14.5px;color:var(--muted);transition:.18s;margin-bottom:2px}
+.side a:hover{background:rgba(59,130,246,.12);color:#fff;transform:translateX(2px)}
+.side a.on{background:linear-gradient(90deg,rgba(59,130,246,.28),rgba(34,211,238,.12));color:#fff;box-shadow:inset 2.5px 0 0 var(--accent)}
+.side a .ic{color:var(--accent)}
+.side .count{margin-left:auto;font-size:11.5px;background:rgba(34,211,238,.14);color:var(--accent);padding:1px 8px;border-radius:999px;font-weight:700}
+main.page{flex:1;min-width:0;padding:30px 28px 70px}
+.scrim{display:none}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:26px;padding:52px 48px;margin-bottom:44px;
+  background:radial-gradient(640px 340px at 88% 0%,rgba(34,211,238,.22),transparent 62%),radial-gradient(520px 320px at 0% 110%,rgba(59,130,246,.24),transparent 60%),linear-gradient(140deg,#0b1734,#060d20 70%)}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(125,211,252,.35) 1.2px,transparent 1.2px);background-size:26px 26px;opacity:.35;mask-image:radial-gradient(600px 300px at 85% 10%,#000,transparent 70%)}
+.hero-in{position:relative;display:flex;gap:44px;align-items:center}
+.hero-photo{position:relative;flex:none;width:196px;height:196px}
+.hero-photo .ring{position:absolute;inset:-12px;border-radius:50%;border:1.5px dashed rgba(34,211,238,.5);animation:spin 26s linear infinite}
+.hero-photo .ring::before,.hero-photo .ring::after{content:"";position:absolute;width:11px;height:11px;border-radius:50%;background:var(--accent);box-shadow:0 0 14px var(--accent)}
+.hero-photo .ring::before{top:6px;left:34px}.hero-photo .ring::after{bottom:2px;right:44px;background:var(--accent2);box-shadow:0 0 14px var(--accent2)}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes drawerIn{from{transform:translateX(-105%)}to{transform:none}}
+.hero-photo .frame{width:100%;height:100%;border-radius:50%;overflow:hidden;display:grid;place-items:center;font-family:Sora;font-size:84px;font-weight:800;color:#04101f;
+  background:var(--grad);box-shadow:0 0 0 4px rgba(34,211,238,.35),0 0 54px rgba(34,211,238,.5)}
+.hero-photo .frame img{width:100%;height:100%;object-fit:cover}
+.hero .kicker{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--accent);
+  border:1px solid rgba(34,211,238,.4);background:rgba(34,211,238,.08);padding:6px 14px;border-radius:999px;margin-bottom:16px}
+.hero h1{font-size:clamp(30px,4.2vw,50px);font-weight:800;max-width:15ch}
+.hero h1 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);font-size:17.5px;max-width:58ch;margin:16px 0 28px}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.orbit{position:absolute;border:1px solid rgba(96,165,250,.22);border-radius:50%;pointer-events:none}
+.orbit.o1{width:340px;height:340px;right:-110px;top:-150px}
+.orbit.o2{width:220px;height:220px;right:-40px;top:-90px;border-color:rgba(34,211,238,.3)}
+
+/* ---------- Buttons / sections / cards ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 24px;border-radius:13px;font-weight:700;font-size:15px;border:1px solid transparent;transition:.2s;min-height:46px}
+.btn.primary{background:var(--grad);color:#04101f;box-shadow:0 10px 28px rgba(34,211,238,.3)}
+.btn.primary:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(34,211,238,.42)}
+.btn.ghost{background:rgba(13,23,48,.7);border-color:var(--line);color:var(--text)}
+.btn.ghost:hover{border-color:rgba(34,211,238,.6);transform:translateY(-2px)}
+.btn.small{padding:8px 16px;min-height:38px;font-size:13.5px;border-radius:10px}
+.btn.danger{background:rgba(248,113,113,.12);border-color:rgba(248,113,113,.4);color:var(--danger)}
+.btn.danger:hover{background:rgba(248,113,113,.2)}
+.btn:disabled{opacity:.5;cursor:not-allowed;transform:none}
+section.block{margin-bottom:48px}
+.sec-head{display:flex;align-items:center;gap:14px;margin-bottom:20px;flex-wrap:wrap}
+.sec-head .bar{width:5px;height:30px;border-radius:4px;background:var(--grad);box-shadow:0 0 14px rgba(34,211,238,.7)}
+.sec-head h2{font-size:clamp(21px,2.6vw,28px);font-weight:700}
+.sec-head p{width:100%;color:var(--muted);margin:2px 0 0 19px;font-size:14.5px}
+.sec-head .more{margin-left:auto;font-weight:700;font-size:14px;color:var(--accent);display:inline-flex;gap:6px;align-items:center;padding:8px 4px}
+.sec-head .more:hover{text-decoration:underline}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(272px,1fr));gap:20px}
+.grid.wide{grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
+.card{background:linear-gradient(165deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:.25s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-5px);border-color:rgba(34,211,238,.5);box-shadow:0 20px 40px rgba(0,0,0,.5),0 0 0 1px rgba(34,211,238,.12)}
+.card .thumb{aspect-ratio:16/9;position:relative;overflow:hidden;background:linear-gradient(135deg,#10234d,#0a2f45)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.card:hover .thumb img{transform:scale(1.06)}
+.thumb-ph{position:absolute;inset:0;display:grid;place-items:center;color:rgba(125,211,252,.75)}
+.thumb-ph .ic{width:52px;height:52px;stroke-width:1.2}
+.thumb-ph::after{content:"";position:absolute;inset:0;background:radial-gradient(320px 160px at 80% 0%,rgba(34,211,238,.28),transparent 65%)}
+.chip{position:absolute;top:12px;left:12px;z-index:2;background:rgba(4,10,24,.78);backdrop-filter:blur(6px);border:1px solid rgba(34,211,238,.45);color:var(--accent);
+  font-size:12px;font-weight:700;padding:4px 11px;border-radius:999px}
+.chip.feat{left:auto;right:12px;background:var(--grad);color:#04101f;border:0}
+.play{position:absolute;inset:0;display:grid;place-items:center;z-index:2}
+.play span{width:58px;height:58px;border-radius:50%;background:rgba(4,10,24,.66);border:1.5px solid rgba(34,211,238,.7);display:grid;place-items:center;color:#fff;transition:.25s;backdrop-filter:blur(4px)}
+.card:hover .play span{background:var(--grad);color:#04101f;transform:scale(1.1)}
+.card .body{padding:18px;display:flex;flex-direction:column;gap:9px;flex:1}
+.card h3{font-size:17.5px;font-weight:700;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card h3 a:hover{color:var(--accent)}
+.card .desc{color:var(--muted);font-size:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:8px 16px;color:var(--faint);font-size:12.5px;font-weight:600;margin-top:auto;padding-top:6px}
+.meta span{display:inline-flex;gap:6px;align-items:center}
+.card .foot{padding:0 18px 18px}
+.empty{border:1.5px dashed rgba(96,165,250,.3);border-radius:var(--r);padding:44px 26px;text-align:center;color:var(--muted);background:rgba(10,18,38,.5)}
+.empty .ic{width:44px;height:44px;color:var(--faint);margin:0 auto 12px;stroke-width:1.3}
+.empty b{color:var(--text);font-family:Sora;font-size:17px;display:block;margin-bottom:6px}
+.empty p{margin:0 auto;max-width:46ch;font-size:14.5px}
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(196px,1fr));gap:16px}
+.cat-card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--r);padding:24px 18px;text-align:center;transition:.25s;position:relative;overflow:hidden}
+.cat-card:hover{transform:translateY(-4px);border-color:rgba(34,211,238,.55);box-shadow:0 16px 34px rgba(0,0,0,.45)}
+.cat-card .cicon{width:62px;height:62px;margin:0 auto 14px;border-radius:18px;display:grid;place-items:center;background:linear-gradient(140deg,rgba(59,130,246,.3),rgba(34,211,238,.16));border:1px solid rgba(34,211,238,.35);color:var(--accent);overflow:hidden}
+.cat-card .cicon img{width:100%;height:100%;object-fit:cover}
+.cat-card h3{font-size:16.5px}
+.cat-card p{color:var(--faint);font-size:13px;margin:6px 0 0;font-weight:600}
+.page-head{margin-bottom:28px}
+.page-head h1{font-size:clamp(28px,3.6vw,40px);font-weight:800}
+.page-head h1 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.page-head p{color:var(--muted);margin:10px 0 0;max-width:70ch}
+.crumbs{display:flex;gap:8px;align-items:center;color:var(--faint);font-size:13px;font-weight:600;margin-bottom:14px;flex-wrap:wrap}
+.crumbs a:hover{color:var(--accent)}
+.toolbar{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:22px;align-items:center}
+.toolbar .grow{flex:1;min-width:200px}
+.pager{display:flex;gap:8px;justify-content:center;margin-top:34px;flex-wrap:wrap}
+.pager button{min-width:44px;height:44px;padding:0 14px;border-radius:11px;border:1px solid var(--line);background:var(--panel);font-weight:700;color:var(--muted)}
+.pager button.on{background:var(--grad);color:#04101f;border:0}
+.pager button:hover:not(.on):not(:disabled){color:#fff;border-color:rgba(34,211,238,.5)}
+.pager button:disabled{opacity:.4;cursor:not-allowed}
+
+/* ---------- Forms ---------- */
+label.f{display:block;font-weight:700;font-size:13.5px;margin-bottom:16px;color:var(--text)}
+label.f>span{display:block;margin-bottom:7px}
+label.f small{display:block;color:var(--faint);font-weight:500;margin-top:6px;font-size:12.5px}
+.inp,select.inp,textarea.inp{width:100%;background:rgba(7,13,29,.85);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:15px;outline:0;transition:.2s;min-height:46px}
+textarea.inp{min-height:110px;resize:vertical;line-height:1.65}
+.inp:focus{border-color:rgba(34,211,238,.65);box-shadow:0 0 0 3px rgba(34,211,238,.14)}
+.inp::placeholder{color:var(--faint)}
+select.inp option{background:var(--panel2)}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.frow3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
+.check{display:flex;gap:11px;align-items:center;font-weight:600;font-size:14.5px;padding:10px 0;cursor:pointer;min-height:44px}
+.check input{width:20px;height:20px;accent-color:var(--accent2)}
+.panel{background:linear-gradient(165deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.panel h3{font-size:18px;margin-bottom:18px}
+.upload-box{border:1.5px dashed rgba(96,165,250,.35);border-radius:14px;padding:18px;text-align:center;color:var(--muted);transition:.2s;background:rgba(7,13,29,.5)}
+.upload-box:hover{border-color:rgba(34,211,238,.6)}
+.upload-box img{max-height:170px;margin:0 auto 12px;border-radius:10px}
+.upload-box .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+
+/* ---------- Article / detail ---------- */
+.article{max-width:860px}
+.article .hero-img{border-radius:20px;overflow:hidden;border:1px solid var(--line);margin-bottom:26px;aspect-ratio:16/8;background:linear-gradient(135deg,#10234d,#0a2f45);position:relative}
+.article .hero-img img{width:100%;height:100%;object-fit:cover}
+.article h1{font-size:clamp(27px,3.8vw,42px);font-weight:800;margin:14px 0}
+.tagrow{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.tag{font-size:12.5px;font-weight:700;color:var(--accent);border:1px solid rgba(34,211,238,.4);padding:4px 12px;border-radius:999px;background:rgba(34,211,238,.07)}
+.prose{font-size:17px;line-height:1.85;color:#d7e5fa}
+.prose p{margin:0 0 18px}.prose h2{font-size:25px;margin:30px 0 12px}.prose h3{font-size:20px;margin:24px 0 10px}
+.prose a{color:var(--accent);text-decoration:underline}
+.prose img{border-radius:14px;margin:18px auto;border:1px solid var(--line)}
+.prose ul,.prose ol{margin:0 0 18px;padding-left:24px}
+.prose blockquote{border-left:3px solid var(--accent);margin:20px 0;padding:6px 18px;color:var(--muted);background:rgba(34,211,238,.05);border-radius:0 12px 12px 0}
+.prose code{background:rgba(59,130,246,.18);padding:2px 7px;border-radius:6px;font-size:.92em}
+.embed{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line);margin:20px 0;background:#000}
+.embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.share-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:30px 0;padding:18px;border:1px solid var(--line);border-radius:14px;background:rgba(10,18,38,.6)}
+.share-row b{font-family:Sora;margin-right:4px}
+.share-row a,.share-row button{display:inline-flex;gap:8px;align-items:center;padding:9px 16px;border-radius:10px;border:1px solid var(--line);background:var(--panel2);font-weight:700;font-size:13.5px;min-height:40px;color:var(--text)}
+.share-row a:hover,.share-row button:hover{border-color:rgba(34,211,238,.6);color:var(--accent)}
+.prevnext{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0}
+.prevnext a{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--panel);transition:.2s}
+.prevnext a:hover{border-color:rgba(34,211,238,.55)}
+.prevnext small{color:var(--faint);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:11px}
+.prevnext b{display:block;margin-top:6px;font-family:Sora;font-size:15.5px}
+.prevnext .nx{text-align:right}
+.dl-hero{display:grid;grid-template-columns:340px 1fr;gap:30px;align-items:start}
+.dl-thumb{border-radius:18px;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/3;position:relative;background:linear-gradient(135deg,#10234d,#0a2f45)}
+.dl-thumb img{width:100%;height:100%;object-fit:cover}
+.spec{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:22px 0}
+.spec div{border:1px solid var(--line);border-radius:12px;padding:14px;background:rgba(10,18,38,.6)}
+.spec small{color:var(--faint);font-weight:700;text-transform:uppercase;font-size:11px;letter-spacing:.08em;display:block}
+.spec b{font-family:Sora;font-size:16px}
+.about-grid{display:grid;grid-template-columns:300px 1fr;gap:36px;align-items:start}
+.about-photo{border-radius:22px;overflow:hidden;border:1px solid var(--line);aspect-ratio:1;display:grid;place-items:center;font-family:Sora;font-size:110px;font-weight:800;color:#04101f;background:var(--grad);box-shadow:0 0 44px rgba(34,211,238,.35)}
+.about-photo img{width:100%;height:100%;object-fit:cover}
+.contact-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:24px;align-items:start}
+.info-line{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);align-items:flex-start}
+.info-line:last-child{border:0}
+.info-line .ic{color:var(--accent);margin-top:3px}
+.info-line small{color:var(--faint);font-weight:700;display:block;font-size:12px;text-transform:uppercase;letter-spacing:.07em}
+
+/* ---------- Footer ---------- */
+footer.site{border-top:1px solid var(--line);background:rgba(5,9,20,.75);margin-top:20px}
+.foot-in{max-width:1440px;margin:0 auto;padding:52px 28px 30px;display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:36px}
+footer.site h4{font-size:15.5px;margin-bottom:16px}
+footer.site p{color:var(--muted);font-size:14.5px;margin:12px 0 0;max-width:42ch}
+.foot-links a{display:block;color:var(--muted);font-size:14.5px;font-weight:600;padding:6px 0}
+.foot-links a:hover{color:var(--accent)}
+.socials{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.socials a{width:42px;height:42px;border-radius:12px;border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);background:var(--panel);transition:.2s}
+.socials a:hover{color:#04101f;background:var(--grad);transform:translateY(-2px)}
+.copy{border-top:1px solid var(--line);padding:20px 28px;text-align:center;color:var(--faint);font-size:13.5px;max-width:1440px;margin:0 auto}
+
+/* ---------- Modal / toast ---------- */
+.modal-bg{position:fixed;inset:0;background:rgba(2,5,12,.78);backdrop-filter:blur(6px);z-index:120;display:grid;place-items:center;padding:18px;overflow-y:auto}
+.modal{width:min(480px,100%);background:linear-gradient(165deg,var(--panel2),#081126);border:1px solid rgba(34,211,238,.35);border-radius:22px;padding:34px;box-shadow:var(--shadow);animation:pop .25s ease}
+.modal.wide{width:min(920px,100%)}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.98)}}
+.modal .lock{width:70px;height:70px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(140deg,rgba(59,130,246,.35),rgba(34,211,238,.15));border:1px solid rgba(34,211,238,.5);color:var(--accent);box-shadow:0 0 30px rgba(34,211,238,.35)}
+.modal h2{text-align:center;font-size:23px}
+.modal .sub{text-align:center;color:var(--muted);margin:10px 0 24px;font-size:14.5px}
+.steps{display:flex;gap:8px;justify-content:center;margin-bottom:24px}
+.steps i{width:38px;height:5px;border-radius:4px;background:rgba(96,165,250,.25)}
+.steps i.on{background:var(--grad);box-shadow:0 0 10px rgba(34,211,238,.7)}
+.err{background:rgba(248,113,113,.1);border:1px solid rgba(248,113,113,.45);color:#fca5a5;border-radius:11px;padding:11px 14px;font-size:14px;font-weight:600;margin-bottom:16px}
+.okmsg{background:rgba(52,211,153,.1);border:1px solid rgba(52,211,153,.45);color:#6ee7b7;border-radius:11px;padding:11px 14px;font-size:14px;font-weight:600;margin-bottom:16px}
+#toast{position:fixed;left:50%;bottom:calc(26px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translate(-50%,80px);z-index:200;background:var(--panel2);border:1px solid rgba(34,211,238,.55);
+  color:var(--text);font-weight:700;font-size:14.5px;padding:14px 22px;border-radius:14px;box-shadow:var(--shadow);transition:.35s;max-width:min(92vw,520px);text-align:center;opacity:0}
+#toast.show{transform:translate(-50%,0);opacity:1}
+.media-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.media-item{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--panel);text-align:left;padding:0;transition:.2s;color:var(--text)}
+.media-item:hover{border-color:rgba(34,211,238,.6)}
+.media-item .mthumb{aspect-ratio:4/3;display:grid;place-items:center;background:linear-gradient(135deg,#10234d,#0a2f45);color:var(--accent);overflow:hidden}
+.media-item .mthumb img{width:100%;height:100%;object-fit:cover}
+.media-item .mname{padding:10px 12px;font-size:12.5px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.media-item .mmeta{padding:0 12px 10px;font-size:11.5px;color:var(--faint);font-weight:600}
+
+/* ---------- Admin ---------- */
+.admin-shell{display:flex;min-height:100dvh;align-items:stretch}
+.admin-side{width:262px;flex:none;background:rgba(6,11,24,.92);border-right:1px solid var(--line);padding:22px 14px;position:sticky;top:0;height:100dvh;overflow-y:auto;scrollbar-width:thin;z-index:80}
+.admin-side .brand{padding:4px 10px 20px;border-bottom:1px solid var(--line);margin-bottom:16px}
+.admin-side a,.admin-side button.navlink{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:11px 12px;border-radius:11px;font-weight:600;font-size:14.5px;color:var(--muted);background:none;border:0;margin-bottom:2px;transition:.18s;min-height:44px}
+.admin-side a:hover,.admin-side button.navlink:hover{background:rgba(59,130,246,.12);color:#fff}
+.admin-side a.on{background:linear-gradient(90deg,rgba(59,130,246,.3),rgba(34,211,238,.12));color:#fff;box-shadow:inset 2.5px 0 0 var(--accent)}
+.admin-side .ic{color:var(--accent)}
+.admin-side h4{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin:18px 12px 8px}
+.admin-main{flex:1;min-width:0;padding:30px 32px 70px;max-width:1240px}
+.admin-top{display:flex;align-items:center;gap:14px;margin-bottom:26px;flex-wrap:wrap}
+.admin-top h1{font-size:clamp(23px,3vw,32px);font-weight:800}
+.admin-top p{color:var(--muted);margin:4px 0 0;font-size:14.5px;width:100%}
+.admin-top .sp{flex:1}
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-bottom:24px}
+.stat{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--r);padding:20px;transition:.2s}
+.stat:hover{border-color:rgba(34,211,238,.5);transform:translateY(-3px)}
+.stat .sic{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(140deg,rgba(59,130,246,.32),rgba(34,211,238,.14));border:1px solid rgba(34,211,238,.35);color:var(--accent);margin-bottom:14px}
+.stat b{font-family:Sora;font-size:30px;display:block;line-height:1.1}
+.stat span{color:var(--muted);font-size:13.5px;font-weight:600}
+.dash-cols{display:grid;grid-template-columns:1.5fr 1fr;gap:20px;align-items:start}
+.chart{display:flex;align-items:flex-end;gap:14px;height:190px;padding-top:16px}
+.chart .col{flex:1;display:flex;flex-direction:column;align-items:center;gap:9px;height:100%;justify-content:flex-end}
+.chart .barv{width:min(52px,80%);border-radius:9px 9px 3px 3px;background:var(--grad);box-shadow:0 0 18px rgba(34,211,238,.35);min-height:5px;transition:height .5s}
+.chart small{color:var(--faint);font-weight:700;font-size:11.5px;text-align:center}
+.chart .cv{font-family:Sora;font-weight:700;font-size:14px}
+.act{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);align-items:flex-start}
+.act:last-child{border:0}
+.act .ic{color:var(--accent);margin-top:2px}
+.act p{margin:0;font-size:14px}
+.act small{color:var(--faint);font-weight:600}
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--panel)}
+table.tbl{width:100%;border-collapse:collapse;min-width:640px}
+.tbl th{text-align:left;font-size:12px;text-transform:uppercase;letter-spacing:.07em;color:var(--faint);padding:14px 16px;border-bottom:1px solid var(--line);background:rgba(13,23,48,.7)}
+.tbl td{padding:13px 16px;border-bottom:1px solid rgba(96,165,250,.09);font-size:14.5px;vertical-align:middle}
+.tbl tr:last-child td{border:0}
+.tbl tr:hover td{background:rgba(59,130,246,.05)}
+.tbl .tcell{display:flex;gap:12px;align-items:center;min-width:0}
+.tbl .tthumb{width:58px;height:40px;border-radius:8px;overflow:hidden;flex:none;display:grid;place-items:center;background:linear-gradient(135deg,#10234d,#0a2f45);color:var(--accent)}
+.tbl .tthumb img{width:100%;height:100%;object-fit:cover}
+.tbl .tcell b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:300px}
+.tbl .tcell small{color:var(--faint);font-weight:600}
+.badge{display:inline-block;font-size:11.5px;font-weight:800;padding:3px 10px;border-radius:999px;letter-spacing:.03em}
+.badge.pub{background:rgba(52,211,153,.14);color:var(--ok);border:1px solid rgba(52,211,153,.4)}
+.badge.draft{background:rgba(251,191,36,.12);color:var(--warn);border:1px solid rgba(251,191,36,.4)}
+.badge.feat{background:rgba(34,211,238,.13);color:var(--accent);border:1px solid rgba(34,211,238,.4)}
+.rowbtns{display:flex;gap:7px;flex-wrap:wrap}
+.iconbtn{width:38px;height:38px;border-radius:10px;border:1px solid var(--line);background:var(--panel2);display:grid;place-items:center;color:var(--muted);transition:.18s}
+.iconbtn:hover{color:var(--accent);border-color:rgba(34,211,238,.55)}
+.iconbtn.del:hover{color:var(--danger);border-color:rgba(248,113,113,.55)}
+.editor-tools{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:9px}
+.editor-tools button{padding:7px 13px;border-radius:9px;border:1px solid var(--line);background:var(--panel2);font-weight:700;font-size:13px;color:var(--muted);min-height:36px}
+.editor-tools button:hover{color:var(--accent);border-color:rgba(34,211,238,.55)}
+.form-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px;padding-top:22px;border-top:1px solid var(--line)}
+.sec-row{display:flex;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.sec-row:last-child{border:0}
+.sec-row .grow{flex:1;min-width:220px}
+.sec-row b{font-family:Sora;display:block}
+.sec-row p{color:var(--muted);margin:3px 0 0;font-size:14px}
+input[type=color].inp{padding:5px;height:46px;cursor:pointer}
+
+/* ---------- Responsive ---------- */
+@media(max-width:1240px){
+  nav.main{display:none}
+  .burger{display:grid}
+  .searchbox input{width:110px}
+}
+@media(max-width:1020px){
+  aside.side{position:fixed;left:0;top:0;height:100dvh;width:282px;z-index:110;background:#070e20;border-right:1px solid var(--line);
+    display:none;padding-top:20px;box-shadow:var(--shadow)}
+  body.side-hidden aside.side{margin-left:0;opacity:1;pointer-events:auto}
+  body.menu-open aside.side{display:block;animation:drawerIn .3s ease}
+  .scrim{display:block;position:fixed;inset:0;background:rgba(2,5,12,.65);z-index:105;opacity:0;visibility:hidden;transition:.3s}
+  body.menu-open .scrim{opacity:1;visibility:visible}
+  .side-toggle{display:none}
+  main.page{padding:24px 20px 60px}
+  .foot-in{grid-template-columns:1fr 1fr}
+  .dash-cols{grid-template-columns:1fr}
+  .dl-hero{grid-template-columns:1fr}
+  .dl-thumb{max-width:440px}
+  .about-grid,.contact-grid{grid-template-columns:1fr}
+  .about-photo{max-width:300px}
+}
+@media(max-width:760px){
+  .top-in{padding:10px 14px;gap:10px;flex-wrap:wrap;height:auto}
+  .brand{margin-right:auto}
+  .searchbox{order:5;flex-basis:100%}
+  .brand b{font-size:17px}
+  .avatar{width:38px;height:38px;font-size:17px}
+  .searchbox{flex:1 1 100%;min-width:0}
+  .searchbox input{width:100%;min-width:0}
+  .hero{padding:38px 22px}
+  .hero-in{flex-direction:column;text-align:center;gap:34px}
+  .hero h1{max-width:none}
+  .hero p{margin-left:auto;margin-right:auto}
+  .hero .cta{justify-content:center}
+  .hero-photo{width:158px;height:158px}
+  .hero-photo .frame{font-size:66px}
+  .frow,.frow3{grid-template-columns:1fr}
+  .prevnext{grid-template-columns:1fr}
+  .prevnext .nx{text-align:left}
+  .foot-in{grid-template-columns:1fr;padding:40px 20px 24px}
+  .admin-side{position:fixed;left:0;top:0;display:none;box-shadow:var(--shadow)}
+  body.menu-open .admin-side{display:block;animation:drawerIn .3s ease}
+  .admin-main{padding:22px 16px 60px}
+  .panel{padding:20px 16px}
+  .modal{padding:26px 20px}
+  .grid,.grid.wide{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:repeat(auto-fill,minmax(148px,1fr))}
+  main.page{padding:20px 14px 56px}
+  .tbl-wrap{overflow-x:visible;border:0;background:none}
+  table.tbl{min-width:0}
+  .tbl thead{display:none}
+  .tbl tr{display:block;border:1px solid var(--line);border-radius:14px;background:var(--panel);margin-bottom:14px;padding:8px 4px}
+  .tbl td{display:block;border:0;padding:7px 14px}
+  .tbl .tcell b{white-space:normal;max-width:none}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+"use strict";
+/* ================= Abdullah AI Net — single-file website =================
+   Saara data isi browser ke localStorage mein save hota hai.            */
+var DB_KEY = "abdullahAiNetDB_v1";
+var SESSION_KEY = "abdullahAiNetSession_v1";
+
+function hashStr(s){var x=5381;for(var i=0;i<s.length;i++){x=((x*33)^s.charCodeAt(i))>>>0;}return ("0000000"+x.toString(16)).slice(-8);}
+function uid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,9);}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function fmtDate(d){if(!d)return"";var t=new Date(d);if(isNaN(t))return esc(d);
+  var m=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  return t.getDate()+" "+m[t.getMonth()]+" "+t.getFullYear();}
+function fmtSize(b){if(!b&&b!==0)return"";if(typeof b==="string")return b;
+  if(b<1024)return b+" B";if(b<1048576)return (b/1024).toFixed(1)+" KB";if(b<1073741824)return (b/1048576).toFixed(2)+" MB";return (b/1073741824).toFixed(2)+" GB";}
+function ytId(url){if(!url)return"";var m=String(url).match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/|live\/)|youtu\.be\/)([A-Za-z0-9_-]{6,})/);return m?m[1]:"";}
+function slugify(s){return String(s||"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");}
+
+/* ---------- Icons (inline SVG) ---------- */
+var ICONS={
+ home:'<path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/>',
+ spark:'<path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4z"/><path d="M19 15.5l.8 2.2 2.2.8-2.2.8L19 21.5l-.8-2.2-2.2-.8 2.2-.8z"/>',
+ layers:'<path d="M12 3 3 8l9 5 9-5z"/><path d="M3 13l9 5 9-5"/>',
+ download:'<path d="M12 4v11"/><path d="m6.5 10.5 5.5 5.5 5.5-5.5"/><path d="M4 20h16"/>',
+ video:'<rect x="3" y="6" width="13" height="12" rx="2.5"/><path d="m16 10.5 5-3v9l-5-3"/>',
+ play:'<path d="M8 5.5v13l11-6.5z"/>',
+ bot:'<rect x="4.5" y="8" width="15" height="11" rx="3"/><path d="M12 8V4.5"/><circle cx="12" cy="3.5" r="1.3"/><circle cx="9" cy="13" r="1.1" fill="currentColor"/><circle cx="15" cy="13" r="1.1" fill="currentColor"/><path d="M9.5 16.5h5"/>',
+ book:'<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 18V5.5"/><path d="M20 18H6.5"/>',
+ grid:'<rect x="4" y="4" width="7" height="7" rx="1.8"/><rect x="13" y="4" width="7" height="7" rx="1.8"/><rect x="4" y="13" width="7" height="7" rx="1.8"/><rect x="13" y="13" width="7" height="7" rx="1.8"/>',
+ fire:'<path d="M12 3s5.5 4.6 5.5 9.5a5.5 5.5 0 0 1-11 0c0-2 1-3.8 2.3-5.2.4 1.3 1.2 2.3 2.4 2.9C11 7.6 11.4 5 12 3z"/>',
+ user:'<circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1.4-3.4 4.2-5 7.5-5s6.1 1.6 7.5 5"/>',
+ mail:'<rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="m4 7 8 6 8-6"/>',
+ search:'<circle cx="11" cy="11" r="7"/><path d="m20.5 20.5-4.6-4.6"/>',
+ menu:'<path d="M4 7h16M4 12h16M4 17h16"/>',
+ x:'<path d="M6 6l12 12M18 6 6 18"/>',
+ chevD:'<path d="m6 9.5 6 6 6-6"/>',
+ arrowR:'<path d="M4 12h15"/><path d="m13.5 6 6 6-6 6"/>',
+ arrowL:'<path d="M20 12H5"/><path d="m10.5 6-6 6 6 6"/>',
+ cal:'<rect x="3.5" y="5.5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3.5v4M16 3.5v4"/>',
+ eye:'<path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3.2"/>',
+ tag:'<path d="M3.5 12.5v-9h9l8 8-9 9z"/><circle cx="8" cy="8" r="1.6"/>',
+ file:'<path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/>',
+ folder:'<path d="M3 7.5A1.5 1.5 0 0 1 4.5 6h5l2 2.5h8A1.5 1.5 0 0 1 21 10v8a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18z"/>',
+ image:'<rect x="3.5" y="5" width="17" height="14" rx="2.5"/><circle cx="9" cy="10" r="1.8"/><path d="m4.5 17.5 5-5 3.5 3.5 3-3 3.5 3.5"/>',
+ lock:'<rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/><circle cx="12" cy="15.5" r="1.6"/>',
+ shield:'<path d="M12 3 5 5.8v5.4c0 4.6 3 7.8 7 9.8 4-2 7-5.2 7-9.8V5.8z"/><path d="m9 11.8 2.2 2.2L15.5 9.5"/>',
+ chart:'<path d="M4 20V10M10 20V4M16 20v-8M21 20H3"/>',
+ edit:'<path d="M4 20h4L19.5 8.5a2.1 2.1 0 0 0-3-3L5 17z"/><path d="m14.5 6.5 3 3"/>',
+ trash:'<path d="M4 7h16M9.5 7V4h5v3M6.5 7l1 13.5h9L17.5 7"/><path d="M10 11v6M14 11v6"/>',
+ plus:'<path d="M12 5v14M5 12h14"/>',
+ star:'<path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/>',
+ gear:'<circle cx="12" cy="12" r="3.4"/><path d="M12 2.8v3M12 18.2v3M2.8 12h3M18.2 12h3M5.5 5.5l2.1 2.1M16.4 16.4l2.1 2.1M18.5 5.5l-2.1 2.1M7.6 16.4l-2.1 2.1"/>',
+ logout:'<path d="M14 4h5v16h-5"/><path d="M3.5 12h11"/><path d="m11 7 5 5-5 5"/>',
+ link:'<path d="M10.5 13.5a4.2 4.2 0 0 0 6 0l3-3a4.2 4.2 0 1 0-6-6l-1.5 1.5"/><path d="M13.5 10.5a4.2 4.2 0 0 0-6 0l-3 3a4.2 4.2 0 1 0 6 6L12 18"/>',
+ share:'<circle cx="6" cy="12" r="2.6"/><circle cx="17.5" cy="5.5" r="2.6"/><circle cx="17.5" cy="18.5" r="2.6"/><path d="m8.4 10.8 6.8-4M8.4 13.2l6.8 4"/>',
+ copy:'<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4.5A1.5 1.5 0 0 1 3 13.5v-9A1.5 1.5 0 0 1 4.5 3h9A1.5 1.5 0 0 1 15 4.5V5"/>',
+ phone:'<path d="M5.5 3.5h3l1.7 4.8-2.3 1.9a12.5 12.5 0 0 0 5.9 5.9l1.9-2.3 4.8 1.7v3a2 2 0 0 1-2.1 2A17.5 17.5 0 0 1 3.5 5.6a2 2 0 0 1 2-2.1z"/>',
+ pin:'<path d="M12 21.5S5 15.8 5 9.8a7 7 0 0 1 14 0c0 6-7 11.7-7 11.7z"/><circle cx="12" cy="9.8" r="2.7"/>',
+ clock:'<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',
+ check:'<path d="m4.5 12.5 5 5 10-11"/>',
+ send:'<path d="M21 3.5 10.5 14"/><path d="M21 3.5 14 21l-3.5-7L3.5 10.5z"/>',
+ globe:'<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.9 5.2 3.9 8.5s-1.3 6.1-3.9 8.5c-2.6-2.4-3.9-5.2-3.9-8.5S9.4 5.9 12 3.5z"/>',
+ cpu:'<rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 7V4M14 7V4M10 20v-3M14 20v-3M7 10H4M7 14H4M20 10h-3M20 14h-3"/>',
+ wrench:'<path d="M14.5 6.5a4.2 4.2 0 0 1 5.6-4L17.5 5l1.2 3 3.3.8a4.2 4.2 0 0 1-5.5 3.4L8 20.7a2 2 0 0 1-2.9-2.9l8.5-8.5a4.2 4.2 0 0 1 .9-2.8z"/>',
+ yt:'<rect x="2.5" y="6" width="19" height="12.5" rx="3.5"/><path d="m10.2 9.8 4.8 2.45-4.8 2.45z" fill="currentColor" stroke="none"/>',
+ fb:'<path d="M14.5 21v-7h2.6l.5-3.2h-3.1V8.6c0-.9.3-1.6 1.7-1.6h1.5V4.2c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.7H8.9V14h2.6v7z"/>',
+ ig:'<rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/>',
+ tw:'<path d="M4 4l7.2 9.6L4.4 20h2.3l5.3-5 4.3 5H20l-7.5-10L18.9 4h-2.3l-4.7 4.5L8 4z"/>',
+ tg:'<path d="M21 4.5 3.8 11.2l6 2.3 2.3 6.2 3.1-4.3 4.9 3.6z"/><path d="M9.8 13.5 18 7"/>',
+ wa:'<path d="M12 3.5a8.5 8.5 0 0 0-7.3 12.8L3.5 20.5l4.3-1.1A8.5 8.5 0 1 0 12 3.5z"/><path d="M9 8.8c.3 2.8 3.4 5.9 6.2 6.2l1-1.7-2.6-1.2-1 .9a6.4 6.4 0 0 1-2.2-2.2l.9-1L10.1 7z"/>',
+ msg:'<path d="M4 5.5h16v11H9l-5 4z"/>',
+ zap:'<path d="M13 2.5 4.5 13.5H11L9.8 21.5 18.5 10H12z"/>',
+ database:'<ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v13c0 1.6 3.4 2.8 7.5 2.8s7.5-1.2 7.5-2.8v-13"/><path d="M4.5 12c0 1.6 3.4 2.8 7.5 2.8s7.5-1.2 7.5-2.8"/>'
+};
+function icon(n,cls){return '<svg class="ic '+(cls||"")+'" viewBox="0 0 24 24" aria-hidden="true">'+(ICONS[n]||ICONS.spark)+'</svg>';}
+var CAT_ICONS=["bot","cpu","book","video","download","zap","globe","wrench","layers","star","database","spark"];
+
+/* ---------- Database (localStorage) ---------- */
+function defaultDB(){
+  return {
+    posts:[], downloads:[], videos:[], media:[], activity:[], messages:[],
+    categories:[
+      {id:"cat-ai-tools",name:"AI Tools",icon:"bot",image:"",desc:"Behtareen AI tools, reviews aur guides"},
+      {id:"cat-tutorials",name:"Tutorials",icon:"book",image:"",desc:"Step-by-step asaan tutorials"},
+      {id:"cat-technology",name:"Technology",icon:"cpu",image:"",desc:"Latest tech khabrein aur tips"},
+      {id:"cat-youtube",name:"YouTube Tips",icon:"video",image:"",desc:"Channel growth ke practical tareeqay"},
+      {id:"cat-downloads",name:"Downloads",icon:"download",image:"",desc:"Useful files aur digital resources"},
+      {id:"cat-resources",name:"Digital Resources",icon:"database",image:"",desc:"Templates, prompts aur resources"}
+    ],
+    settings:{
+      siteName:"Abdullah AI Net", logo:"", profilePhoto:"", siteUrl:"",
+      heroKicker:"Abdullah AI Net",
+      heroHeading:"AI Aur Technology Ki Duniya Mein Khush Aamdeed!",
+      heroDesc:"Yahan aapko Artificial Intelligence, AI Tools, Technology Tutorials, Digital Resources aur useful downloads aik hi jagah milenge.",
+      aboutText:"Abdullah AI Net aik technology platform hai jahan Artificial Intelligence, AI Tools, asaan tutorials aur useful digital resources Roman Urdu mein share kiye jate hain, taake har banda technology ko asani se seekh sakay.",
+      footerText:"Artificial Intelligence, AI Tools, Technology Tutorials aur useful downloads — sab kuch aik hi jagah, asaan Roman Urdu mein.",
+      accent:"#22d3ee", accent2:"#3b82f6",
+      email:"", phone:"", address:"",
+      social:{youtube:"",facebook:"",instagram:"",twitter:"",telegram:"",whatsapp:""}
+    },
+    security:{
+      question:"Ap ka naam kya hai?",
+      answerHash:"9630b96d", accessHash:"814bcc29", securityHash:"8b7255b2",
+      fails:0, lockUntil:0
+    }
+  };
+}
+var DB;
+function loadDB(){
+  try{var raw=localStorage.getItem(DB_KEY); DB=raw?JSON.parse(raw):defaultDB();}
+  catch(e){DB=defaultDB();}
+  var d=defaultDB();
+  ["posts","downloads","videos","media","activity","messages","categories"].forEach(function(k){if(!Array.isArray(DB[k]))DB[k]=d[k];});
+  DB.settings=Object.assign({},d.settings,DB.settings||{});
+  DB.settings.social=Object.assign({},d.settings.social,(DB.settings||{}).social||{});
+  DB.security=Object.assign({},d.security,DB.security||{});
+}
+function saveDB(){
+  try{localStorage.setItem(DB_KEY,JSON.stringify(DB));return true;}
+  catch(e){toast("Storage full ho gayi hai — bari files delete karke dobara koshish karein.");return false;}
+}
+function logAct(text,ic){
+  DB.activity.unshift({id:uid(),text:text,icon:ic||"spark",at:new Date().toISOString()});
+  DB.activity=DB.activity.slice(0,40);
+}
+function catById(id){return DB.categories.filter(function(c){return c.id===id;})[0]||null;}
+function catName(id){var c=catById(id);return c?c.name:"General";}
+function published(){return DB.posts.filter(function(p){return p.status==="published";})
+  .sort(function(a,b){return new Date(b.date||b.createdAt)-new Date(a.date||a.createdAt);});}
+function sortedDownloads(){return DB.downloads.slice().sort(function(a,b){return new Date(b.createdAt)-new Date(a.createdAt);});}
+function sortedVideos(){return DB.videos.slice().sort(function(a,b){return new Date(b.createdAt)-new Date(a.createdAt);});}
+
+/* ---------- Toast / modal helpers ---------- */
+var toastTimer=null;
+function toast(msg){var t=document.getElementById("toast");t.textContent=msg;t.classList.add("show");
+  clearTimeout(toastTimer);toastTimer=setTimeout(function(){t.classList.remove("show");},3400);}
+function openModal(html,wide){
+  closeModal();
+  var bg=document.createElement("div");bg.className="modal-bg";bg.id="modalBg";
+  bg.innerHTML='<div class="modal'+(wide?" wide":"")+'" role="dialog" aria-modal="true">'+html+'</div>';
+  bg.addEventListener("click",function(e){if(e.target===bg)closeModal();});
+  document.body.appendChild(bg);
+  var f=bg.querySelector("input,textarea,select,button");if(f)setTimeout(function(){f.focus();},60);
+  return bg;
+}
+function closeModal(){var m=document.getElementById("modalBg");if(m)m.remove();}
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){closeModal();document.body.classList.remove("menu-open");}});
+function confirmBox(title,msg,okLabel,onOk){
+  var bg=openModal('<div class="lock" style="color:var(--danger);border-color:rgba(248,113,113,.5)">'+icon("trash","lg")+'</div>'+
+    '<h2>'+esc(title)+'</h2><p class="sub">'+esc(msg)+'</p>'+
+    '<div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">'+
+    '<button class="btn ghost" id="cfNo">Cancel</button>'+
+    '<button class="btn danger" id="cfYes">'+esc(okLabel||"Delete Karein")+'</button></div>');
+  bg.querySelector("#cfNo").onclick=closeModal;
+  bg.querySelector("#cfYes").onclick=function(){closeModal();onOk();};
+}
+
+/* ---------- Content renderer (markdown-lite) ---------- */
+function renderContent(text){
+  if(!text)return"";
+  var lines=String(text).split(/\r?\n/),html="",inList=false,inOl=false;
+  function inline(s){
+    s=esc(s);
+    s=s.replace(/!\[([^\]]*)\]\((https?:[^)\s]+|data:image[^)\s]+)\)/g,'<img src="$2" alt="$1" loading="lazy">');
+    s=s.replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>');
+    s=s.replace(/\*\*([^*]+)\*\*/g,"<strong>$1</strong>");
+    s=s.replace(/(^|[^*])\*([^*\n]+)\*/g,"$1<em>$2</em>");
+    s=s.replace(/`([^`]+)`/g,"<code>$1</code>");
+    return s;
+  }
+  function closeLists(){if(inList){html+="</ul>";inList=false;}if(inOl){html+="</ol>";inOl=false;}}
+  lines.forEach(function(raw){
+    var line=raw.trim();
+    var yt=ytId(line);
+    if(yt&&/^https?:\/\//.test(line)&&line.indexOf(" ")<0){closeLists();
+      html+='<div class="embed"><iframe src="https://www.youtube.com/embed/'+yt+'" title="Video" allowfullscreen loading="lazy"></iframe></div>';return;}
+    if(!line){closeLists();return;}
+    if(/^###\s/.test(line)){closeLists();html+="<h3>"+inline(line.slice(4))+"</h3>";return;}
+    if(/^##\s/.test(line)){closeLists();html+="<h2>"+inline(line.slice(3))+"</h2>";return;}
+    if(/^#\s/.test(line)){closeLists();html+="<h2>"+inline(line.slice(2))+"</h2>";return;}
+    if(/^>\s?/.test(line)){closeLists();html+="<blockquote>"+inline(line.replace(/^>\s?/,""))+"</blockquote>";return;}
+    if(/^[-*]\s/.test(line)){if(inOl){html+="</ol>";inOl=false;}if(!inList){html+="<ul>";inList=true;}
+      html+="<li>"+inline(line.slice(2))+"</li>";return;}
+    if(/^\d+[.)]\s/.test(line)){if(inList){html+="</ul>";inList=false;}if(!inOl){html+="<ol>";inOl=true;}
+      html+="<li>"+inline(line.replace(/^\d+[.)]\s/,""))+"</li>";return;}
+    closeLists();html+="<p>"+inline(line)+"</p>";
+  });
+  closeLists();return html;
+}
+
+/* ---------- Shared card templates ---------- */
+function thumbHTML(img,ic,chip,feat){
+  return '<div class="thumb">'+(chip?'<span class="chip">'+esc(chip)+'</span>':"")+
+    (feat?'<span class="chip feat">Featured</span>':"")+
+    (img?'<img src="'+img+'" alt="" loading="lazy">':'<div class="thumb-ph">'+icon(ic||"image")+'</div>')+'</div>';
+}
+function postCard(p){
+  return '<article class="card"><a href="#/post/'+p.id+'" aria-label="'+esc(p.title)+'">'+
+    thumbHTML(p.image,"image",catName(p.category),p.featured)+'</a>'+
+    '<div class="body"><h3><a href="#/post/'+p.id+'">'+esc(p.title)+'</a></h3>'+
+    (p.excerpt?'<p class="desc">'+esc(p.excerpt)+'</p>':"")+
+    '<div class="meta"><span>'+icon("cal","sm")+fmtDate(p.date||p.createdAt)+'</span>'+
+    '<span>'+icon("eye","sm")+(p.views||0)+' views</span></div></div>'+
+    '<div class="foot"><a class="btn primary small" href="#/post/'+p.id+'">Read More '+icon("arrowR","sm")+'</a></div></article>';
+}
+function downloadCard(d){
+  return '<article class="card"><a href="#/download/'+d.id+'" aria-label="'+esc(d.name)+'">'+
+    thumbHTML(d.thumbnail,"download",catName(d.category))+'</a>'+
+    '<div class="body"><h3><a href="#/download/'+d.id+'">'+esc(d.name)+'</a></h3>'+
+    (d.description?'<p class="desc">'+esc(d.description)+'</p>':"")+
+    '<div class="meta">'+(d.fileType?'<span>'+icon("file","sm")+esc(d.fileType)+'</span>':"")+
+    (d.fileSize?'<span>'+icon("database","sm")+esc(fmtSize(d.fileSize))+'</span>':"")+
+    '<span>'+icon("download","sm")+(d.downloads||0)+' downloads</span></div></div>'+
+    '<div class="foot"><a class="btn primary small" href="#/download/'+d.id+'">'+icon("download","sm")+' Download Karein</a></div></article>';
+}
+function videoThumb(v){return v.thumbnail||(ytId(v.url)?"https://i.ytimg.com/vi/"+ytId(v.url)+"/hqdefault.jpg":"");}
+function videoCard(v){
+  var t=videoThumb(v);
+  return '<article class="card"><a href="#/video/'+v.id+'" aria-label="'+esc(v.title)+'"><div class="thumb">'+
+    '<span class="chip">'+esc(catName(v.category))+'</span>'+
+    (t?'<img src="'+t+'" alt="" loading="lazy">':'<div class="thumb-ph">'+icon("video")+'</div>')+
+    '<div class="play"><span>'+icon("play")+'</span></div></div></a>'+
+    '<div class="body"><h3><a href="#/video/'+v.id+'">'+esc(v.title)+'</a></h3>'+
+    (v.description?'<p class="desc">'+esc(v.description)+'</p>':"")+
+    '<div class="meta"><span>'+icon("cal","sm")+fmtDate(v.createdAt)+'</span>'+
+    '<span>'+icon("eye","sm")+(v.views||0)+' views</span></div></div>'+
+    '<div class="foot"><a class="btn primary small" href="#/video/'+v.id+'">'+icon("play","sm")+' Watch Now</a></div></article>';
+}
+function emptyState(title,msg,ic){
+  return '<div class="empty">'+icon(ic||"spark")+'<b>'+esc(title)+'</b><p>'+esc(msg)+'</p></div>';
+}
+function sectionHead(title,sub,moreHref,moreLabel){
+  return '<div class="sec-head"><span class="bar"></span><h2>'+esc(title)+'</h2>'+
+    (moreHref?'<a class="more" href="'+moreHref+'">'+esc(moreLabel||"Sab Dekhein")+' '+icon("arrowR","sm")+'</a>':"")+
+    (sub?'<p>'+esc(sub)+'</p>':"")+'</div>';
+}
+function shareUrl(){
+  var base=(DB.settings.siteUrl||"").trim();
+  if(!base)return "";
+  return base.replace(/\/+$/,"")+"/"+(location.hash||"#/");
+}
+function shareRow(title){
+  var url=shareUrl(), t=encodeURIComponent(title), u=encodeURIComponent(url);
+  return '<div class="share-row"><b>'+icon("share","sm")+' Share Karein</b>'+
+    '<a href="https://wa.me/?text='+t+(url?'%20'+u:"")+'" target="_blank" rel="noopener">'+icon("wa","sm")+' WhatsApp</a>'+
+    (url?'<a href="https://www.facebook.com/sharer/sharer.php?u='+u+'" target="_blank" rel="noopener">'+icon("fb","sm")+' Facebook</a>':"")+
+    '<a href="https://twitter.com/intent/tweet?text='+t+(url?'&url='+u:"")+'" target="_blank" rel="noopener">'+icon("tw","sm")+' X</a>'+
+    '<a href="https://t.me/share/url?'+(url?'url='+u+'&':"")+'text='+t+'" target="_blank" rel="noopener">'+icon("tg","sm")+' Telegram</a>'+
+    '<button type="button" data-copy-link>'+icon("copy","sm")+' Link Copy Karein</button></div>';
+}
+document.addEventListener("click",function(e){
+  var b=e.target.closest?e.target.closest("[data-copy-link]"):null;
+  if(!b)return;
+  var url=shareUrl();
+  if(!url){toast("Pehle Admin > Website Settings mein apni Website URL set karein, phir link copy hoga.");return;}
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(url).then(function(){toast("Link copy ho gaya!");},function(){toast(url);});
+  }else{
+    var ta=document.createElement("textarea");ta.value=url;document.body.appendChild(ta);ta.select();
+    try{document.execCommand("copy");toast("Link copy ho gaya!");}catch(err){toast(url);}
+    ta.remove();
+  }
+});
+
+/* ---------- Public shell ---------- */
+var NAV=[
+  {href:"#/",label:"Home",icon:"home",key:"home"},
+  {href:"#/new",label:"New Posts",icon:"spark",key:"new"},
+  {href:"#/all",label:"All Posts",icon:"layers",key:"all"},
+  {href:"#/downloads",label:"Downloads",icon:"download",key:"downloads"},
+  {href:"#/videos",label:"Videos",icon:"video",key:"videos"},
+  {href:"#/ai-tools",label:"AI Tools",icon:"bot",key:"ai-tools"},
+  {href:"#/tutorials",label:"Tutorials",icon:"book",key:"tutorials"},
+  {href:"#/categories",label:"Categories",icon:"grid",key:"categories"},
+  {href:"#/about",label:"About",icon:"user",key:"about"},
+  {href:"#/contact",label:"Contact",icon:"mail",key:"contact"}
+];
+function avatarHTML(cls){
+  var s=DB.settings;
+  if(s.logo)return '<span class="avatar '+(cls||"")+'"><img src="'+s.logo+'" alt="'+esc(s.siteName)+'"></span>';
+  if(s.profilePhoto)return '<span class="avatar '+(cls||"")+'"><img src="'+s.profilePhoto+'" alt="'+esc(s.siteName)+'"></span>';
+  return '<span class="avatar '+(cls||"")+'">'+esc((s.siteName||"A").trim().charAt(0).toUpperCase())+'</span>';
+}
+function brandHTML(){
+  var name=DB.settings.siteName||"Abdullah AI Net";
+  var parts=name.split(" ");
+  var styled=parts.length>1?esc(parts.slice(0,-1).join(" "))+" <span>"+esc(parts[parts.length-1])+"</span>":esc(name);
+  return '<a class="brand" href="#/">'+avatarHTML()+'<b>'+styled+'</b></a>';
+}
+function socialLinksHTML(){
+  var s=DB.settings.social,defs=[["youtube","yt","YouTube"],["facebook","fb","Facebook"],["instagram","ig","Instagram"],
+    ["twitter","tw","X (Twitter)"],["telegram","tg","Telegram"],["whatsapp","wa","WhatsApp"]];
+  var out=defs.filter(function(d){return s[d[0]];}).map(function(d){
+    return '<a href="'+esc(s[d[0]])+'" target="_blank" rel="noopener" aria-label="'+d[2]+'">'+icon(d[1])+'</a>';}).join("");
+  return out?'<div class="socials">'+out+'</div>':"";
+}
+function publicShell(active,content){
+  var navHTML=NAV.map(function(n){
+    if(n.key==="all"){
+      return '<span class="navdrop"><button type="button" aria-haspopup="true">All Posts '+icon("chevD","sm")+'</button><span class="menu">'+
+        '<a href="#/all">'+icon("layers","sm")+' All Posts</a><a href="#/new">'+icon("spark","sm")+' New Posts</a>'+
+        '<a href="#/featured">'+icon("star","sm")+' Featured Posts</a><a href="#/popular">'+icon("fire","sm")+' Popular Posts</a></span></span>';
+    }
+    if(n.key==="categories"&&DB.categories.length){
+      return '<span class="navdrop"><button type="button" aria-haspopup="true">Categories '+icon("chevD","sm")+'</button><span class="menu">'+
+        DB.categories.slice(0,8).map(function(c){return '<a href="#/category/'+c.id+'">'+icon(c.icon||"grid","sm")+' '+esc(c.name)+'</a>';}).join("")+
+        '<a href="#/categories">'+icon("grid","sm")+' Sab Categories</a></span></span>';
+    }
+    return '<a href="'+n.href+'" class="'+(active===n.key?"on":"")+'">'+n.label+'</a>';
+  }).join("");
+  var sideItems=NAV.slice(0,8).concat([{href:"#/popular",label:"Popular Posts",icon:"fire",key:"popular"}]).concat(NAV.slice(8));
+  var counts={all:published().length,downloads:DB.downloads.length,videos:DB.videos.length,categories:DB.categories.length};
+  var sideHTML=sideItems.map(function(n){
+    return '<a href="'+n.href+'" class="'+(active===n.key?"on":"")+'">'+icon(n.icon)+esc(n.label)+
+      (counts[n.key]!=null?'<span class="count">'+counts[n.key]+'</span>':"")+'</a>';
+  }).join("");
+  var year=new Date().getFullYear();
+  return '<header class="top"><div class="top-in">'+
+    '<button class="burger" id="burgerBtn" aria-label="Menu kholein">'+icon("menu")+'</button>'+
+    '<button class="side-toggle" id="sideToggle" aria-label="Sidebar chhupayein ya dikhayein">'+icon("layers")+'</button>'+
+    brandHTML()+
+    '<nav class="main" aria-label="Main navigation">'+navHTML+'</nav>'+
+    '<form class="searchbox" id="searchForm" role="search">'+icon("search","sm")+
+    '<input id="searchInput" type="search" placeholder="Search karein..." aria-label="Search karein" autocomplete="off">'+
+    '<button type="submit" aria-label="Search">'+icon("arrowR","sm")+'</button></form>'+
+    '</div></header>'+
+    '<div class="shell"><aside class="side" aria-label="Sidebar"><h4>Menu</h4>'+sideHTML+
+    (DB.categories.length?'<h4>Categories</h4>'+DB.categories.slice(0,6).map(function(c){
+      return '<a href="#/category/'+c.id+'">'+icon(c.icon||"grid")+esc(c.name)+'</a>';}).join(""):"")+
+    '</aside><main class="page" id="pageMain">'+content+'</main></div>'+
+    '<div class="scrim" id="scrim"></div>'+
+    '<footer class="site"><div class="foot-in">'+
+    '<div>'+brandHTML()+'<p>'+esc(DB.settings.footerText)+'</p>'+socialLinksHTML()+'</div>'+
+    '<div><h4>Quick Links</h4><div class="foot-links">'+
+      '<a href="#/">Home</a><a href="#/new">New Posts</a><a href="#/all">All Posts</a><a href="#/downloads">Downloads</a><a href="#/videos">Videos</a></div></div>'+
+    '<div><h4>Explore</h4><div class="foot-links">'+
+      '<a href="#/ai-tools">AI Tools</a><a href="#/tutorials">Tutorials</a><a href="#/categories">Categories</a><a href="#/popular">Popular Posts</a><a href="#/featured">Featured Posts</a></div></div>'+
+    '<div><h4>Maloomat</h4><div class="foot-links">'+
+      '<a href="#/about">About</a><a href="#/contact">Contact</a><a href="#/privacy">Privacy Policy</a><a href="#/disclaimer">Disclaimer</a><a href="#/terms">Terms and Conditions</a></div></div>'+
+    '</div><div class="copy">© '+year+' '+esc(DB.settings.siteName)+'. Tamam haqooq mehfooz hain.</div></footer>';
+}
+function bindShell(){
+  var burger=document.getElementById("burgerBtn");
+  if(burger)burger.onclick=function(){document.body.classList.toggle("menu-open");};
+  var scrim=document.getElementById("scrim");
+  if(scrim)scrim.onclick=function(){document.body.classList.remove("menu-open");};
+  var st=document.getElementById("sideToggle");
+  if(st)st.onclick=function(){document.body.classList.toggle("side-hidden");};
+  document.querySelectorAll("aside.side a, nav.main a").forEach(function(a){
+    a.addEventListener("click",function(){document.body.classList.remove("menu-open");});
+  });
+  var form=document.getElementById("searchForm");
+  if(form)form.onsubmit=function(e){
+    e.preventDefault();
+    var q=document.getElementById("searchInput").value.trim();
+    if(!q)return;
+    if(hashStr("aan:"+q.toLowerCase())==="1e33956e"){openAdminAuth();form.reset();return;}
+    location.hash="#/search?q="+encodeURIComponent(q);
+  };
+}
+function applyTheme(){
+  var s=DB.settings;
+  document.documentElement.style.setProperty("--accent",s.accent||"#22d3ee");
+  document.documentElement.style.setProperty("--accent2",s.accent2||"#3b82f6");
+  document.title=s.siteName||"Abdullah AI Net";
+}
+
+/* ---------- Public pages ---------- */
+function heroHTML(){
+  var s=DB.settings;
+  var heading=esc(s.heroHeading);
+  var words=heading.split(" ");
+  if(words.length>3)heading=words.slice(0,-2).join(" ")+" <em>"+words.slice(-2).join(" ")+"</em>";
+  var photo=s.profilePhoto?'<img src="'+s.profilePhoto+'" alt="'+esc(s.siteName)+'">':esc((s.siteName||"A").trim().charAt(0).toUpperCase());
+  return '<section class="hero"><span class="orbit o1"></span><span class="orbit o2"></span><div class="hero-in">'+
+    '<div class="hero-photo"><span class="ring"></span><div class="frame">'+photo+'</div></div>'+
+    '<div><span class="kicker">'+icon("spark","sm")+' '+esc(s.heroKicker||s.siteName)+'</span>'+
+    '<h1>'+heading+'</h1><p>'+esc(s.heroDesc)+'</p>'+
+    '<div class="cta"><a class="btn primary" href="#/all">'+icon("layers","sm")+' Explore Posts</a>'+
+    '<a class="btn ghost" href="#/downloads">'+icon("download","sm")+' Explore Downloads</a></div>'+
+    '</div></div></section>';
+}
+function catCardsHTML(list){
+  return '<div class="cat-grid">'+list.map(function(c){
+    var n=published().filter(function(p){return p.category===c.id;}).length+
+          DB.videos.filter(function(v){return v.category===c.id;}).length+
+          DB.downloads.filter(function(d){return d.category===c.id;}).length;
+    return '<a class="cat-card" href="#/category/'+c.id+'"><span class="cicon">'+
+      (c.image?'<img src="'+c.image+'" alt="">':icon(c.icon||"grid","lg"))+'</span>'+
+      '<h3>'+esc(c.name)+'</h3><p>'+n+' items</p></a>';
+  }).join("")+'</div>';
+}
+function pageHome(){
+  var posts=published();
+  var featured=posts.filter(function(p){return p.featured;}).slice(0,6);
+  var latest=posts.slice(0,6);
+  var popular=posts.slice().sort(function(a,b){return (b.views||0)-(a.views||0);}).slice(0,3);
+  var dls=sortedDownloads().slice(0,6), vids=sortedVideos().slice(0,6);
+  var h=heroHTML();
+  h+='<section class="block">'+sectionHead("Featured Posts","Khaas taur par chuni hui behtareen posts","#/featured")+
+    (featured.length?'<div class="grid">'+featured.map(postCard).join("")+'</div>'
+      :emptyState("Abhi koi featured post nahi","Jald hi yahan khaas posts nazar aayengi. Tab tak Latest Posts zaroor dekhein.","star"))+'</section>';
+  h+='<section class="block">'+sectionHead("Latest Posts","Sab se nayi posts, sab se pehle yahan","#/all","View All Posts")+
+    (latest.length?'<div class="grid">'+latest.map(postCard).join("")+'</div>'
+      :emptyState("Abhi koi post publish nahi hui","Pehli post jald aa rahi hai — AI tools, tutorials aur technology par behtareen content ke liye tayyar rahein.","layers"))+'</section>';
+  h+='<section class="block">'+sectionHead("Popular Posts","Sab se zyada parhi jane wali posts","#/popular")+
+    (popular.length?'<div class="grid">'+popular.map(postCard).join("")+'</div>'
+      :emptyState("Abhi popular posts nahi hain","Jab posts publish hongi to sab se zyada parhi jane wali posts yahan nazar aayengi.","fire"))+'</section>';
+  h+='<section class="block">'+sectionHead("Latest Downloads","Useful files aur digital resources, bilkul muft","#/downloads")+
+    (dls.length?'<div class="grid">'+dls.map(downloadCard).join("")+'</div>'
+      :emptyState("Abhi koi download available nahi","Jald hi yahan useful files, templates aur resources download ke liye milenge.","download"))+'</section>';
+  h+='<section class="block">'+sectionHead("Latest Videos","Nayi videos aur practical tutorials","#/videos")+
+    (vids.length?'<div class="grid">'+vids.map(videoCard).join("")+'</div>'
+      :emptyState("Abhi koi video add nahi hui","Jald hi yahan AI aur technology par videos nazar aayengi.","video"))+'</section>';
+  h+='<section class="block">'+sectionHead("Browse Categories","Apni pasand ki category chunein aur explore karein","#/categories")+
+    (DB.categories.length?catCardsHTML(DB.categories)
+      :emptyState("Abhi koi category nahi","Categories jald add ki jayengi.","grid"))+'</section>';
+  return h;
+}
+function pageHeadHTML(title,sub,crumb){
+  return '<div class="page-head"><div class="crumbs"><a href="#/">Home</a> '+icon("chevD","sm")+' <span>'+esc(crumb||title)+'</span></div>'+
+    '<h1>'+title+'</h1>'+(sub?'<p>'+esc(sub)+'</p>':"")+'</div>';
+}
+var listState={cat:"",q:"",page:1};
+function postsListPage(kind){
+  var posts=published();
+  var title,sub,crumb;
+  if(kind==="new"){title="New <em>Posts</em>";crumb="New Posts";sub="Sab se nayi posts pehle — taaza tareen content yahan milega.";}
+  else if(kind==="featured"){title="Featured <em>Posts</em>";crumb="Featured Posts";sub="Khaas taur par chuni hui behtareen posts.";posts=posts.filter(function(p){return p.featured;});}
+  else if(kind==="popular"){title="Popular <em>Posts</em>";crumb="Popular Posts";sub="Sab se zyada parhi jane wali posts.";posts=posts.slice().sort(function(a,b){return (b.views||0)-(a.views||0);});}
+  else{title="All <em>Posts</em>";crumb="All Posts";sub="Tamam posts aik hi jagah — category se filter karein ya title se search karein.";}
+  var filtered=posts.filter(function(p){
+    if(listState.cat&&p.category!==listState.cat)return false;
+    if(listState.q&&p.title.toLowerCase().indexOf(listState.q.toLowerCase())<0)return false;
+    return true;
+  });
+  var per=9,pages=Math.max(1,Math.ceil(filtered.length/per));
+  if(listState.page>pages)listState.page=pages;
+  var pageItems=filtered.slice((listState.page-1)*per,listState.page*per);
+  var h=pageHeadHTML(title,sub,crumb);
+  h+='<div class="toolbar"><div class="grow"><input class="inp" id="postSearch" type="search" placeholder="Post ka title search karein..." value="'+esc(listState.q)+'" aria-label="Post search"></div>'+
+    '<select class="inp" id="postCatFilter" style="max-width:260px" aria-label="Category filter"><option value="">Sab Categories</option>'+
+    DB.categories.map(function(c){return '<option value="'+c.id+'"'+(listState.cat===c.id?" selected":"")+'>'+esc(c.name)+'</option>';}).join("")+
+    '</select></div>';
+  h+=pageItems.length?'<div class="grid">'+pageItems.map(postCard).join("")+'</div>'
+    :emptyState("Koi post nahi mili",listState.q||listState.cat?"Aapki search ya filter se koi post match nahi hui. Kuch aur try karein.":"Abhi yahan koi post publish nahi hui. Jald hi naya content aa raha hai.","search");
+  if(pages>1){
+    h+='<nav class="pager" aria-label="Pages"><button data-page="'+(listState.page-1)+'" '+(listState.page<=1?"disabled":"")+'>'+icon("arrowL","sm")+'</button>';
+    for(var i=1;i<=pages;i++)h+='<button data-page="'+i+'" class="'+(i===listState.page?"on":"")+'">'+i+'</button>';
+    h+='<button data-page="'+(listState.page+1)+'" '+(listState.page>=pages?"disabled":"")+'>'+icon("arrowR","sm")+'</button></nav>';
+  }
+  return h;
+}
+function bindPostsList(kind){
+  var s=document.getElementById("postSearch"),c=document.getElementById("postCatFilter");
+  if(s)s.addEventListener("input",function(){listState.q=s.value;listState.page=1;rerenderKeepFocus("postSearch");});
+  if(c)c.addEventListener("change",function(){listState.cat=c.value;listState.page=1;render();});
+  document.querySelectorAll(".pager button[data-page]").forEach(function(b){
+    b.onclick=function(){listState.page=parseInt(b.dataset.page,10)||1;render();window.scrollTo({top:0,behavior:"smooth"});};
+  });
+}
+function rerenderKeepFocus(id){
+  var el=document.getElementById(id),val=el?el.value:"",pos=el?el.selectionStart:0;
+  render();
+  var n=document.getElementById(id);
+  if(n){n.focus();n.value=val;try{n.setSelectionRange(pos,pos);}catch(e){}}
+}
+function pagePost(id){
+  var posts=published();
+  var idx=-1;posts.forEach(function(p,i){if(p.id===id)idx=i;});
+  if(idx<0)return pageHeadHTML("Post <em>Nahi Mili</em>","Ye post maujood nahi hai ya delete ho chuki hai.","Post")+
+    emptyState("Post nahi mili","Ho sakta hai ye post delete ho gayi ho. All Posts mein ja kar doosri posts dekhein.","search")+
+    '<p style="text-align:center;margin-top:22px"><a class="btn primary" href="#/all">All Posts Dekhein</a></p>';
+  var p=posts[idx];
+  p.views=(p.views||0)+1;saveDB();
+  document.title=(p.seoTitle||p.title)+" — "+DB.settings.siteName;
+  var related=posts.filter(function(x){return x.id!==p.id&&x.category===p.category;}).slice(0,3);
+  if(related.length<3)related=related.concat(posts.filter(function(x){return x.id!==p.id&&related.indexOf(x)<0;}).slice(0,3-related.length));
+  var prev=posts[idx+1],next=posts[idx-1];
+  var h='<article class="article"><div class="crumbs"><a href="#/">Home</a> '+icon("chevD","sm")+
+    ' <a href="#/all">All Posts</a> '+icon("chevD","sm")+' <a href="#/category/'+p.category+'">'+esc(catName(p.category))+'</a></div>';
+  h+='<span class="tag">'+esc(catName(p.category))+'</span>';
+  h+='<h1>'+esc(p.title)+'</h1>';
+  h+='<div class="meta" style="font-size:13.5px"><span>'+icon("cal","sm")+fmtDate(p.date||p.createdAt)+'</span>'+
+     '<span>'+icon("user","sm")+esc(DB.settings.siteName)+'</span><span>'+icon("eye","sm")+(p.views||0)+' views</span></div>';
+  if(p.image)h+='<div class="hero-img" style="margin-top:22px"><img src="'+p.image+'" alt="'+esc(p.title)+'"></div>';
+  if(p.excerpt)h+='<p style="font-size:18px;color:var(--muted);margin:22px 0">'+esc(p.excerpt)+'</p>';
+  h+='<div class="prose">'+renderContent(p.content)+'</div>';
+  if(p.videoUrl&&ytId(p.videoUrl))h+='<div class="embed"><iframe src="https://www.youtube.com/embed/'+ytId(p.videoUrl)+'" title="Video" allowfullscreen loading="lazy"></iframe></div>';
+  if(p.downloadUrl)h+='<p style="margin:24px 0"><a class="btn primary" href="'+esc(p.downloadUrl)+'" target="_blank" rel="noopener" download>'+icon("download","sm")+' File Download Karein</a></p>';
+  if(p.tags&&p.tags.length)h+='<div class="tagrow">'+p.tags.map(function(t){return '<a class="tag" href="#/search?q='+encodeURIComponent(t)+'">#'+esc(t)+'</a>';}).join("")+'</div>';
+  h+=shareRow(p.title);
+  if(prev||next){
+    h+='<nav class="prevnext">';
+    h+=prev?'<a href="#/post/'+prev.id+'"><small>'+icon("arrowL","sm")+' Pichli Post</small><b>'+esc(prev.title)+'</b></a>':'<span></span>';
+    h+=next?'<a class="nx" href="#/post/'+next.id+'"><small>Agli Post '+icon("arrowR","sm")+'</small><b>'+esc(next.title)+'</b></a>':'<span></span>';
+    h+='</nav>';
+  }
+  h+='</article>';
+  if(related.length)h+='<section class="block" style="margin-top:44px">'+sectionHead("Related Posts","Isi topic par mazeed posts")+
+    '<div class="grid">'+related.map(postCard).join("")+'</div></section>';
+  return h;
+}
+function pageDownloads(){
+  var dls=sortedDownloads();
+  var h=pageHeadHTML("Down<em>loads</em>","Useful files, templates aur digital resources — category chunein aur muft download karein.","Downloads");
+  h+='<div class="toolbar"><div class="grow"><input class="inp" id="dlSearch" type="search" placeholder="Download search karein..." value="'+esc(listState.q)+'" aria-label="Download search"></div>'+
+    '<select class="inp" id="dlCat" style="max-width:260px" aria-label="Category filter"><option value="">Sab Categories</option>'+
+    DB.categories.map(function(c){return '<option value="'+c.id+'"'+(listState.cat===c.id?" selected":"")+'>'+esc(c.name)+'</option>';}).join("")+'</select></div>';
+  var filtered=dls.filter(function(d){
+    if(listState.cat&&d.category!==listState.cat)return false;
+    if(listState.q&&(d.name+" "+(d.description||"")).toLowerCase().indexOf(listState.q.toLowerCase())<0)return false;
+    return true;
+  });
+  h+=filtered.length?'<div class="grid">'+filtered.map(downloadCard).join("")+'</div>'
+    :emptyState("Koi download nahi mila",dls.length?"Aapki search se koi file match nahi hui.":"Abhi koi file upload nahi hui. Jald hi useful downloads yahan milenge.","download");
+  return h;
+}
+function pageDownloadDetail(id){
+  var d=DB.downloads.filter(function(x){return x.id===id;})[0];
+  if(!d)return pageHeadHTML("File <em>Nahi Mili</em>","Ye download maujood nahi hai.","Downloads")+
+    emptyState("File nahi mili","Ho sakta hai ye file delete ho gayi ho.","download");
+  document.title=d.name+" — "+DB.settings.siteName;
+  var related=sortedDownloads().filter(function(x){return x.id!==d.id&&x.category===d.category;}).slice(0,3);
+  var h='<div class="crumbs"><a href="#/">Home</a> '+icon("chevD","sm")+' <a href="#/downloads">Downloads</a> '+icon("chevD","sm")+' <span>'+esc(d.name)+'</span></div>';
+  h+='<div class="dl-hero"><div class="dl-thumb">'+(d.thumbnail?'<img src="'+d.thumbnail+'" alt="'+esc(d.name)+'">':'<div class="thumb-ph">'+icon("download")+'</div>')+'</div>';
+  h+='<div><span class="tag">'+esc(catName(d.category))+'</span><h1 style="font-size:clamp(26px,3.4vw,38px);margin:14px 0">'+esc(d.name)+'</h1>';
+  if(d.description)h+='<p style="color:var(--muted);font-size:16.5px;margin:0">'+esc(d.description)+'</p>';
+  h+='<div class="spec">'+
+    (d.fileType?'<div><small>File Type</small><b>'+esc(d.fileType)+'</b></div>':"")+
+    (d.fileSize?'<div><small>File Size</small><b>'+esc(fmtSize(d.fileSize))+'</b></div>':"")+
+    '<div><small>Downloads</small><b>'+(d.downloads||0)+'</b></div>'+
+    '<div><small>Upload Date</small><b>'+fmtDate(d.createdAt)+'</b></div></div>';
+  h+='<button class="btn primary" id="dlBtn" style="font-size:16px;padding:15px 32px">'+icon("download")+' Abhi Download Karein</button>';
+  h+=shareRow(d.name);
+  h+='</div></div>';
+  if(related.length)h+='<section class="block" style="margin-top:48px">'+sectionHead("Related Downloads","Isi category ki mazeed files")+
+    '<div class="grid">'+related.map(downloadCard).join("")+'</div></section>';
+  setTimeout(function(){
+    var b=document.getElementById("dlBtn");if(!b)return;
+    b.onclick=function(){
+      d.downloads=(d.downloads||0)+1;saveDB();
+      if(d.fileData){
+        var a=document.createElement("a");a.href=d.fileData;a.download=d.fileName||d.name;
+        document.body.appendChild(a);a.click();a.remove();
+        toast("Download shuru ho gaya hai!");
+      }else if(d.externalUrl){
+        window.open(d.externalUrl,"_blank","noopener");
+        toast("Download link khul gaya hai!");
+      }else toast("Is file ka download link abhi available nahi.");
+    };
+  },0);
+  return h;
+}
+function pageVideos(){
+  var vids=sortedVideos();
+  var h=pageHeadHTML("Vid<em>eos</em>","AI, technology aur YouTube growth par practical videos — dekhein aur seekhein.","Videos");
+  h+='<div class="toolbar"><div class="grow"><input class="inp" id="vidSearch" type="search" placeholder="Video search karein..." value="'+esc(listState.q)+'" aria-label="Video search"></div>'+
+    '<select class="inp" id="vidCat" style="max-width:260px" aria-label="Category filter"><option value="">Sab Categories</option>'+
+    DB.categories.map(function(c){return '<option value="'+c.id+'"'+(listState.cat===c.id?" selected":"")+'>'+esc(c.name)+'</option>';}).join("")+'</select></div>';
+  var filtered=vids.filter(function(v){
+    if(listState.cat&&v.category!==listState.cat)return false;
+    if(listState.q&&(v.title+" "+(v.description||"")).toLowerCase().indexOf(listState.q.toLowerCase())<0)return false;
+    return true;
+  });
+  h+=filtered.length?'<div class="grid wide">'+filtered.map(videoCard).join("")+'</div>'
+    :emptyState("Koi video nahi mili",vids.length?"Aapki search se koi video match nahi hui.":"Abhi koi video add nahi hui. Jald hi nayi videos yahan nazar aayengi.","video");
+  return h;
+}
+function pageVideoDetail(id){
+  var v=DB.videos.filter(function(x){return x.id===id;})[0];
+  if(!v)return pageHeadHTML("Video <em>Nahi Mili</em>","Ye video maujood nahi hai.","Videos")+
+    emptyState("Video nahi mili","Ho sakta hai ye video delete ho gayi ho.","video");
+  v.views=(v.views||0)+1;saveDB();
+  document.title=v.title+" — "+DB.settings.siteName;
+  var related=sortedVideos().filter(function(x){return x.id!==v.id;}).slice(0,3);
+  var h='<article class="article" style="max-width:960px"><div class="crumbs"><a href="#/">Home</a> '+icon("chevD","sm")+
+    ' <a href="#/videos">Videos</a> '+icon("chevD","sm")+' <a href="#/category/'+v.category+'">'+esc(catName(v.category))+'</a></div>';
+  var yid=ytId(v.url);
+  if(yid)h+='<div class="embed" style="margin-top:0"><iframe src="https://www.youtube.com/embed/'+yid+'" title="'+esc(v.title)+'" allowfullscreen></iframe></div>';
+  else if(v.url)h+='<p><a class="btn primary" href="'+esc(v.url)+'" target="_blank" rel="noopener">'+icon("play","sm")+' Video Dekhein</a></p>';
+  h+='<span class="tag">'+esc(catName(v.category))+'</span><h1>'+esc(v.title)+'</h1>';
+  h+='<div class="meta" style="font-size:13.5px"><span>'+icon("cal","sm")+fmtDate(v.createdAt)+'</span><span>'+icon("eye","sm")+(v.views||0)+' views</span></div>';
+  if(v.description)h+='<div class="prose" style="margin-top:20px">'+renderContent(v.description)+'</div>';
+  h+=shareRow(v.title)+'</article>';
+  if(related.length)h+='<section class="block" style="margin-top:44px">'+sectionHead("Mazeed Videos","Aapko ye videos bhi pasand aa sakti hain","#/videos")+
+    '<div class="grid">'+related.map(videoCard).join("")+'</div></section>';
+  return h;
+}
+function topicPage(kind){
+  var isAI=kind==="ai-tools";
+  var match=function(catId){var n=catName(catId).toLowerCase();
+    return isAI?(n.indexOf("ai")>=0||n.indexOf("tool")>=0):(n.indexOf("tutorial")>=0||n.indexOf("guide")>=0);};
+  var posts=published().filter(function(p){return match(p.category);});
+  var vids=sortedVideos().filter(function(v){return match(v.category);});
+  var dls=sortedDownloads().filter(function(d){return match(d.category);});
+  var cats=DB.categories.filter(function(c){return match(c.id);});
+  var h=pageHeadHTML(isAI?"AI <em>Tools</em>":"Tuto<em>rials</em>",
+    isAI?"Behtareen AI tools ki maloomat, reviews aur istemal ke tareeqay — sab Roman Urdu mein."
+        :"Step-by-step asaan tutorials — AI, technology aur YouTube growth seekhein.",
+    isAI?"AI Tools":"Tutorials");
+  if(cats.length)h+='<section class="block">'+catCardsHTML(cats)+'</section>';
+  h+='<section class="block">'+sectionHead(isAI?"AI Tools Posts":"Tutorial Posts","")+
+    (posts.length?'<div class="grid">'+posts.map(postCard).join("")+'</div>'
+      :emptyState("Abhi yahan koi post nahi",isAI?"AI Tools par posts jald aa rahi hain.":"Tutorials jald aa rahe hain — tayyar rahein!",isAI?"bot":"book"))+'</section>';
+  if(vids.length)h+='<section class="block">'+sectionHead(isAI?"AI Tools Videos":"Tutorial Videos","")+
+    '<div class="grid">'+vids.map(videoCard).join("")+'</div></section>';
+  if(dls.length)h+='<section class="block">'+sectionHead("Related Downloads","")+
+    '<div class="grid">'+dls.map(downloadCard).join("")+'</div></section>';
+  return h;
+}
+function pageCategories(){
+  var h=pageHeadHTML("Cate<em>gories</em>","Tamam categories — apni pasand ka topic chunein aur posts, videos aur downloads explore karein.","Categories");
+  h+=DB.categories.length?catCardsHTML(DB.categories)
+    :emptyState("Abhi koi category nahi","Categories jald add ki jayengi.","grid");
+  return h;
+}
+function pageCategory(id){
+  var c=catById(id);
+  if(!c)return pageHeadHTML("Category <em>Nahi Mili</em>","Ye category maujood nahi hai.","Categories")+
+    emptyState("Category nahi mili","Ho sakta hai ye category delete ho gayi ho.","grid");
+  document.title=c.name+" — "+DB.settings.siteName;
+  var posts=published().filter(function(p){return p.category===id;});
+  var vids=sortedVideos().filter(function(v){return v.category===id;});
+  var dls=sortedDownloads().filter(function(d){return d.category===id;});
+  var h=pageHeadHTML(esc(c.name),c.desc||"","Categories");
+  if(!posts.length&&!vids.length&&!dls.length)
+    h+=emptyState("Is category mein abhi kuch nahi","Jald hi is category mein posts, videos aur downloads add honge.",c.icon||"grid");
+  if(posts.length)h+='<section class="block">'+sectionHead("Posts","")+'<div class="grid">'+posts.map(postCard).join("")+'</div></section>';
+  if(vids.length)h+='<section class="block">'+sectionHead("Videos","")+'<div class="grid">'+vids.map(videoCard).join("")+'</div></section>';
+  if(dls.length)h+='<section class="block">'+sectionHead("Downloads","")+'<div class="grid">'+dls.map(downloadCard).join("")+'</div></section>';
+  return h;
+}
+function pageAbout(){
+  var s=DB.settings;
+  var photo=s.profilePhoto?'<img src="'+s.profilePhoto+'" alt="'+esc(s.siteName)+'">':esc((s.siteName||"A").trim().charAt(0).toUpperCase());
+  var h=pageHeadHTML("About <em>"+esc(s.siteName)+"</em>","","About");
+  h+='<div class="about-grid"><div><div class="about-photo">'+photo+'</div>'+socialLinksHTML()+'</div>';
+  h+='<div class="panel"><h3>'+esc(s.siteName)+'</h3><div class="prose" style="font-size:16px">'+renderContent(s.aboutText)+'</div>';
+  h+='<div class="spec"><div><small>Posts</small><b>'+published().length+'</b></div>'+
+     '<div><small>Videos</small><b>'+DB.videos.length+'</b></div>'+
+     '<div><small>Downloads</small><b>'+DB.downloads.length+'</b></div>'+
+     '<div><small>Categories</small><b>'+DB.categories.length+'</b></div></div>';
+  h+='<div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn primary" href="#/all">Posts Dekhein</a>'+
+     '<a class="btn ghost" href="#/contact">Rabta Karein</a></div></div></div>';
+  return h;
+}
+function pageContact(){
+  var s=DB.settings;
+  var h=pageHeadHTML("Contact <em>Karein</em>","Koi sawal, mashwara ya feedback ho to neeche form bhar kar bhejein — jald jawab milega.","Contact");
+  h+='<div class="contact-grid"><div class="panel"><h3>Rabta Maloomat</h3>';
+  var any=false;
+  if(s.email){h+='<div class="info-line">'+icon("mail")+'<div><small>Email</small><a href="mailto:'+esc(s.email)+'">'+esc(s.email)+'</a></div></div>';any=true;}
+  if(s.phone){h+='<div class="info-line">'+icon("phone")+'<div><small>Phone / WhatsApp</small><span>'+esc(s.phone)+'</span></div></div>';any=true;}
+  if(s.address){h+='<div class="info-line">'+icon("pin")+'<div><small>Address</small><span>'+esc(s.address)+'</span></div></div>';any=true;}
+  if(!any)h+='<p style="color:var(--muted);margin:0">Rabta maloomat jald update ki jayengi. Tab tak form ke zariye paigham bhejein.</p>';
+  h+=socialLinksHTML()+'</div>';
+  h+='<form class="panel" id="contactForm"><h3>Paigham Bhejein</h3>'+
+    '<label class="f"><span>Aapka Naam *</span><input class="inp" id="cfName" required placeholder="Apna naam likhein"></label>'+
+    '<label class="f"><span>Email *</span><input class="inp" id="cfEmail" type="email" required placeholder="apki@email.com"></label>'+
+    '<label class="f"><span>Subject</span><input class="inp" id="cfSubject" placeholder="Paigham ka subject"></label>'+
+    '<label class="f"><span>Paigham *</span><textarea class="inp" id="cfMsg" required placeholder="Apna paigham yahan likhein..."></textarea></label>'+
+    '<button class="btn primary" type="submit">'+icon("send","sm")+' Paigham Bhejein</button></form></div>';
+  setTimeout(function(){
+    var f=document.getElementById("contactForm");if(!f)return;
+    f.onsubmit=function(e){e.preventDefault();
+      var name=document.getElementById("cfName").value.trim(),
+          email=document.getElementById("cfEmail").value.trim(),
+          subject=document.getElementById("cfSubject").value.trim(),
+          msg=document.getElementById("cfMsg").value.trim();
+      if(!name||!email||!msg){toast("Baraye meharbani tamam zaroori khane bharein.");return;}
+      DB.messages.unshift({id:uid(),name:name,email:email,subject:subject,message:msg,at:new Date().toISOString(),read:false});
+      logAct("Naya contact paigham: "+name,"mail");saveDB();
+      f.reset();toast("Shukriya "+name+"! Aapka paigham mil gaya hai.");
+    };
+  },0);
+  return h;
+}
+function legalPage(kind){
+  var name=DB.settings.siteName;
+  var data={
+    privacy:{t:"Privacy <em>Policy</em>",c:"Privacy Policy",body:
+      "## Aapki Privacy\n"+name+" par aapki privacy hamare liye bohat ahem hai. Ye website aapki zaati maloomat (jaise naam ya email) sirf usi waqt leti hai jab aap khud contact form ke zariye bhejte hain.\n"+
+      "## Data Ka Istemal\n- Aapka paigham sirf jawab dene ke liye istemal hota hai.\n- Aapki maloomat kisi teesri party ko farokht ya share nahi ki jati.\n- Website ka content aapke browser mein save hota hai taake website tez aur behtar chale.\n"+
+      "## Cookies\nYe website zaroori functionality ke liye browser storage istemal kar sakti hai. Aap apne browser ki settings se isay kabhi bhi saaf kar sakte hain.\n"+
+      "## Rabta\nPrivacy se mutaliq koi sawal ho to Contact page se rabta karein."},
+    disclaimer:{t:"Dis<em>claimer</em>",c:"Disclaimer",body:
+      "## Aam Maloomat\n"+name+" par di gayi tamam maloomat sirf taleemi aur maloomati maqasid ke liye hain. Hum koshish karte hain ke har maloomat durust aur taaza ho, lekin is ki mukammal durustgi ki zamanat nahi di ja sakti.\n"+
+      "## External Links\nIs website par doosri websites ke links ho sakte hain. Un websites ke content ki zimmedari hamari nahi hai.\n"+
+      "## Downloads\nDownloads istemal karne se pehle apni zimmedari par check kar lein. Kisi nuqsan ki surat mein "+name+" zimmedar nahi hoga.\n"+
+      "## Tabdeeli\nYe disclaimer baghair kisi notice ke tabdeel kiya ja sakta hai."},
+    terms:{t:"Terms and <em>Conditions</em>",c:"Terms and Conditions",body:
+      "## Website Ka Istemal\n"+name+" istemal karke aap in sharait se ittefaq karte hain. Website ka content sirf zaati aur taleemi istemal ke liye hai.\n"+
+      "## Content Ke Haqooq\nIs website ka tamam content "+name+" ki milkiyat hai. Baghair ijazat copy ya dobara publish karna mana hai.\n"+
+      "## Mamnoo Istemal\n- Website ko nuqsan pohchane ki koshish karna.\n- Ghalat ya gumrah kun maloomat phailana.\n- Kisi aur ke haqooq ki khilaf warzi karna.\n"+
+      "## Tabdeeli\nHum in sharait ko kisi bhi waqt update kar sakte hain. Website ka musalsal istemal nayi sharait ki qabooliyat samjha jayega."}
+  }[kind];
+  return pageHeadHTML(data.t,"",data.c)+'<article class="article"><div class="prose">'+renderContent(data.body)+'</div></article>';
+}
+function pageSearch(q){
+  q=(q||"").trim();
+  var ql=q.toLowerCase();
+  var match=function(){for(var i=0;i<arguments.length;i++){if(String(arguments[i]||"").toLowerCase().indexOf(ql)>=0)return true;}return false;};
+  var posts=published().filter(function(p){return match(p.title,p.excerpt,p.content,(p.tags||[]).join(" "),catName(p.category));});
+  var dls=sortedDownloads().filter(function(d){return match(d.name,d.description,catName(d.category));});
+  var vids=sortedVideos().filter(function(v){return match(v.title,v.description,catName(v.category));});
+  var cats=DB.categories.filter(function(c){return match(c.name,c.desc);});
+  var total=posts.length+dls.length+vids.length+cats.length;
+  var h=pageHeadHTML("Search <em>Results</em>",q?('"'+q+'" ke liye '+total+" results mile."):"Search karne ke liye kuch likhein.","Search");
+  if(!total)h+=emptyState("Koi result nahi mila","Aapki search se kuch match nahi hua. Mukhtalif alfaaz try karein, ya categories browse karein.","search")+
+    '<p style="text-align:center;margin-top:22px"><a class="btn primary" href="#/categories">Categories Dekhein</a></p>';
+  if(cats.length)h+='<section class="block">'+sectionHead("Categories","")+'<div class="cat-grid">'+
+    cats.map(function(c){return '<a class="cat-card" href="#/category/'+c.id+'"><span class="cicon">'+
+      (c.image?'<img src="'+c.image+'" alt="">':icon(c.icon||"grid","lg"))+'</span><h3>'+esc(c.name)+'</h3></a>';}).join("")+'</div></section>';
+  if(posts.length)h+='<section class="block">'+sectionHead("Posts","")+'<div class="grid">'+posts.map(postCard).join("")+'</div></section>';
+  if(vids.length)h+='<section class="block">'+sectionHead("Videos","")+'<div class="grid">'+vids.map(videoCard).join("")+'</div></section>';
+  if(dls.length)h+='<section class="block">'+sectionHead("Downloads","")+'<div class="grid">'+dls.map(downloadCard).join("")+'</div></section>';
+  return h;
+}
+function bindListToolbar(searchId,catId){
+  var s=document.getElementById(searchId),c=document.getElementById(catId);
+  if(s)s.addEventListener("input",function(){listState.q=s.value;rerenderKeepFocus(searchId);});
+  if(c)c.addEventListener("change",function(){listState.cat=c.value;render();});
+}
+
+/* ---------- Admin authentication ---------- */
+function isAdmin(){
+  try{var s=JSON.parse(localStorage.getItem(SESSION_KEY)||"null");
+    return !!(s&&s.expires>Date.now());}catch(e){return false;}
+}
+function setSession(){
+  localStorage.setItem(SESSION_KEY,JSON.stringify({expires:Date.now()+2*60*60*1000}));
+}
+function clearSession(){localStorage.removeItem(SESSION_KEY);}
+function openAdminAuth(){
+  if(isAdmin()){location.hash="#/admin";return;}
+  var step=1;
+  function lockLeft(){return Math.max(0,(DB.security.lockUntil||0)-Date.now());}
+  function draw(err){
+    var titles=["Security Sawal","Access Code","Security Code"];
+    var labels=[DB.security.question,"Enter Your Access Code","Enter Your Security Code"];
+    var locked=lockLeft()>0;
+    var bg=openModal(
+      '<div class="lock">'+icon("lock","lg")+'</div>'+
+      '<h2>Admin Login</h2><p class="sub">Step '+step+' / 3 — '+titles[step-1]+'</p>'+
+      '<div class="steps"><i class="'+(step>=1?"on":"")+'"></i><i class="'+(step>=2?"on":"")+'"></i><i class="'+(step>=3?"on":"")+'"></i></div>'+
+      (err?'<div class="err">'+esc(err)+'</div>':"")+
+      (locked?'<div class="err">Bohat zyada ghalat koshishen ho gayi hain. Baraye meharbani '+Math.ceil(lockLeft()/60000)+' minute baad dobara koshish karein.</div>':"")+
+      '<form id="authForm"><label class="f"><span>'+esc(labels[step-1])+'</span>'+
+      '<input class="inp" id="authInput" type="'+(step===1?"text":"password")+'" autocomplete="off" '+(locked?"disabled":"")+
+      ' placeholder="'+(step===1?"Apna jawab likhein":"Code likhein")+'"></label>'+
+      '<button class="btn primary" type="submit" style="width:100%" '+(locked?"disabled":"")+'>'+icon("shield","sm")+' Aage Barhein</button>'+
+      '<button class="btn ghost" type="button" id="authCancel" style="width:100%;margin-top:10px">Cancel</button></form>');
+    bg.querySelector("#authCancel").onclick=closeModal;
+    bg.querySelector("#authForm").onsubmit=function(e){
+      e.preventDefault();
+      if(lockLeft()>0){draw();return;}
+      var val=document.getElementById("authInput").value.trim();
+      var expected=[DB.security.answerHash,DB.security.accessHash,DB.security.securityHash][step-1];
+      var norm=step===1?val.toLowerCase().replace(/\s+/g," "):val;
+      if(hashStr("aan:"+norm)===expected){
+        if(step<3){step++;draw();}
+        else{
+          DB.security.fails=0;DB.security.lockUntil=0;
+          logAct("Admin login kamyab hua","shield");saveDB();setSession();closeModal();
+          toast("Khush aamdeed! Admin dashboard khul gaya hai.");
+          location.hash="#/admin";
+        }
+      }else{
+        DB.security.fails=(DB.security.fails||0)+1;
+        if(DB.security.fails>=5){
+          DB.security.lockUntil=Date.now()+5*60*1000;DB.security.fails=0;step=1;saveDB();
+          draw("Bohat zyada ghalat koshishen — login 5 minute ke liye band kar diya gaya hai.");
+        }else{
+          saveDB();
+          draw("Ghalat jawab. Dobara koshish karein. ("+(5-DB.security.fails)+" koshishen baqi hain)");
+        }
+      }
+    };
+  }
+  draw();
+}
+
+/* ---------- Admin shell ---------- */
+var ADMIN_NAV=[
+  {href:"#/admin",label:"Dashboard",icon:"chart",key:"dashboard"},
+  {href:"#/admin/new-post",label:"Create New Post",icon:"plus",key:"new-post"},
+  {href:"#/admin/posts",label:"Manage Posts",icon:"layers",key:"posts"},
+  {href:"#/admin/new-download",label:"Create Download",icon:"download",key:"new-download"},
+  {href:"#/admin/downloads",label:"Manage Downloads",icon:"folder",key:"downloads"},
+  {href:"#/admin/new-video",label:"Add Video",icon:"video",key:"new-video"},
+  {href:"#/admin/videos",label:"Manage Videos",icon:"play",key:"videos"},
+  {href:"#/admin/categories",label:"Categories",icon:"grid",key:"categories"},
+  {href:"#/admin/media",label:"Media Library",icon:"image",key:"media"},
+  {href:"#/admin/settings",label:"Website Settings",icon:"gear",key:"settings"},
+  {href:"#/admin/security",label:"Security Settings",icon:"shield",key:"security"}
+];
+function adminShell(active,title,sub,content,actions){
+  var nav=ADMIN_NAV.map(function(n){
+    return '<a href="'+n.href+'" class="'+(active===n.key?"on":"")+'">'+icon(n.icon)+esc(n.label)+'</a>';
+  }).join("");
+  return '<div class="admin-shell"><aside class="admin-side">'+brandHTML()+
+    '<h4>Admin Panel</h4>'+nav+
+    '<h4>Website</h4><a href="#/">'+icon("globe")+' Website Dekhein</a>'+
+    '<button class="navlink" id="logoutBtn">'+icon("logout")+' Logout</button>'+
+    '</aside><div class="scrim" id="scrim"></div>'+
+    '<main class="admin-main"><div class="admin-top">'+
+    '<button class="burger" id="burgerBtn" aria-label="Menu kholein">'+icon("menu")+'</button>'+
+    '<div><h1>'+esc(title)+'</h1>'+(sub?'<p>'+esc(sub)+'</p>':"")+'</div>'+
+    '<span class="sp"></span>'+(actions||"")+'</div>'+content+'</main></div>';
+}
+function bindAdminShell(){
+  var b=document.getElementById("burgerBtn");
+  if(b)b.onclick=function(){document.body.classList.toggle("menu-open");};
+  var sc=document.getElementById("scrim");
+  if(sc)sc.onclick=function(){document.body.classList.remove("menu-open");};
+  document.querySelectorAll(".admin-side a").forEach(function(a){
+    a.addEventListener("click",function(){document.body.classList.remove("menu-open");});
+  });
+  var lo=document.getElementById("logoutBtn");
+  if(lo)lo.onclick=function(){
+    clearSession();toast("Logout ho gaya hai. Allah Hafiz!");
+    location.hash="#/";
+  };
+}
+function statCard(ic,val,label){
+  return '<div class="stat"><span class="sic">'+icon(ic,"lg")+'</span><b>'+val+'</b><span>'+esc(label)+'</span></div>';
+}
+function pageAdminDashboard(){
+  var pub=DB.posts.filter(function(p){return p.status==="published";}).length;
+  var draft=DB.posts.length-pub;
+  var unread=DB.messages.filter(function(m){return !m.read;}).length;
+  var h='<div class="stat-grid">'+
+    statCard("layers",DB.posts.length,"Total Posts")+
+    statCard("check",pub,"Published Posts")+
+    statCard("edit",draft,"Draft Posts")+
+    statCard("download",DB.downloads.length,"Total Downloads")+
+    statCard("video",DB.videos.length,"Total Videos")+
+    statCard("grid",DB.categories.length,"Total Categories")+
+    statCard("mail",unread,"Naye Paigham")+
+    statCard("eye",DB.posts.reduce(function(a,p){return a+(p.views||0);},0),"Total Post Views")+
+    '</div>';
+  var months=[],now=new Date();
+  for(var i=5;i>=0;i--){var d=new Date(now.getFullYear(),now.getMonth()-i,1);
+    months.push({label:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][d.getMonth()],
+      y:d.getFullYear(),m:d.getMonth(),n:0});}
+  DB.posts.forEach(function(p){var d=new Date(p.createdAt);
+    months.forEach(function(mo){if(d.getFullYear()===mo.y&&d.getMonth()===mo.m)mo.n++;});});
+  var max=Math.max(1,Math.max.apply(null,months.map(function(m){return m.n;})));
+  h+='<div class="dash-cols"><div class="panel"><h3>Posts — Pichle 6 Mahine</h3><div class="chart">'+
+    months.map(function(m){return '<div class="col"><span class="cv">'+m.n+'</span>'+
+      '<div class="barv" style="height:'+Math.max(4,Math.round(m.n/max*120))+'px"></div><small>'+m.label+'</small></div>';}).join("")+
+    '</div><div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px">'+
+    '<a class="btn primary small" href="#/admin/new-post">'+icon("plus","sm")+' Nayi Post</a>'+
+    '<a class="btn ghost small" href="#/admin/new-download">'+icon("download","sm")+' Download Add Karein</a>'+
+    '<a class="btn ghost small" href="#/admin/new-video">'+icon("video","sm")+' Video Add Karein</a></div></div>';
+  h+='<div class="panel"><h3>Recent Activity</h3>'+
+    (DB.activity.length?DB.activity.slice(0,8).map(function(a){
+      return '<div class="act">'+icon(a.icon||"spark")+'<div><p>'+esc(a.text)+'</p><small>'+fmtDate(a.at)+'</small></div></div>';
+    }).join(""):'<p style="color:var(--muted);margin:0">Abhi koi activity nahi hai. Pehli post publish karein!</p>')+'</div></div>';
+  if(DB.messages.length){
+    h+='<div class="panel" style="margin-top:20px"><h3>Contact Paigham ('+DB.messages.length+')</h3>'+
+      DB.messages.slice(0,10).map(function(m){
+        return '<div class="act">'+icon("mail")+'<div style="flex:1;min-width:0"><p><b>'+esc(m.name)+'</b> — '+esc(m.subject||"Paigham")+
+          (m.read?'':' <span class="badge feat">Naya</span>')+'</p><p style="color:var(--muted)">'+esc(m.message)+'</p>'+
+          '<small>'+esc(m.email)+' · '+fmtDate(m.at)+'</small></div>'+
+          '<span class="rowbtns">'+(m.read?"":'<button class="iconbtn" data-msg-read="'+m.id+'" title="Parha hua mark karein">'+icon("check","sm")+'</button>')+
+          '<a class="iconbtn" href="mailto:'+esc(m.email)+'" title="Jawab dein">'+icon("send","sm")+'</a>'+
+          '<button class="iconbtn del" data-msg-del="'+m.id+'" title="Delete karein">'+icon("trash","sm")+'</button></span></div>';
+      }).join("")+'</div>';
+  }
+  setTimeout(function(){
+    document.querySelectorAll("[data-msg-read]").forEach(function(b){b.onclick=function(){
+      var m=DB.messages.filter(function(x){return x.id===b.dataset.msgRead;})[0];
+      if(m){m.read=true;saveDB();render();}};});
+    document.querySelectorAll("[data-msg-del]").forEach(function(b){b.onclick=function(){
+      confirmBox("Paigham Delete Karein?","Ye paigham hamesha ke liye delete ho jayega.","Delete Karein",function(){
+        DB.messages=DB.messages.filter(function(x){return x.id!==b.dataset.msgDel;});saveDB();render();toast("Paigham delete ho gaya.");});};});
+  },0);
+  return h;
+}
+
+/* ---------- Upload helpers ---------- */
+function readFileAsDataURL(file,cb){
+  var r=new FileReader();
+  r.onload=function(){cb(r.result);};
+  r.onerror=function(){toast("File parhne mein masla hua. Dobara koshish karein.");};
+  r.readAsDataURL(file);
+}
+function imageFieldHTML(id,label,current,hint){
+  return '<label class="f"><span>'+esc(label)+'</span></label>'+
+    '<div class="upload-box" id="'+id+'Box" style="margin-bottom:16px">'+
+    (current?'<img src="'+current+'" alt="">':'<div style="color:var(--faint)">'+icon("image","lg")+'<div>Abhi koi image nahi</div></div>')+
+    '<div class="row"><label class="btn ghost small" style="cursor:pointer">'+icon("download","sm")+' Image Upload Karein'+
+    '<input type="file" accept="image/*" id="'+id+'File" hidden></label>'+
+    '<button type="button" class="btn ghost small" id="'+id+'Media">'+icon("folder","sm")+' Media Library Se Chunein</button>'+
+    (current?'<button type="button" class="btn danger small" id="'+id+'Clear">Hatayein</button>':"")+
+    '</div>'+(hint?'<small style="display:block;margin-top:10px;color:var(--faint)">'+esc(hint)+'</small>':"")+'</div>'+
+    '<input type="hidden" id="'+id+'" value="'+esc(current||"")+'">';
+}
+function bindImageField(id,onChange){
+  var hidden=document.getElementById(id);
+  function setVal(v){hidden.value=v;if(onChange)onChange(v);refresh();}
+  function refresh(){
+    var box=document.getElementById(id+"Box");if(!box)return;
+    var parent=box.parentNode;
+    var tmp=document.createElement("div");
+    tmp.innerHTML=imageFieldHTML(id,"",hidden.value);
+    var newBox=tmp.querySelector(".upload-box");
+    parent.replaceChild(newBox,box);
+    bindImageField(id,onChange);
+  }
+  var f=document.getElementById(id+"File");
+  if(f)f.onchange=function(){if(f.files[0])readFileAsDataURL(f.files[0],setVal);};
+  var m=document.getElementById(id+"Media");
+  if(m)m.onclick=function(){openMediaPicker(function(item){setVal(item.data);});};
+  var c=document.getElementById(id+"Clear");
+  if(c)c.onclick=function(){setVal("");};
+}
+function openMediaPicker(cb){
+  var imgs=DB.media.filter(function(m){return (m.type||"").indexOf("image")===0;});
+  var bg=openModal('<h2 style="text-align:left">Media Library</h2><p class="sub" style="text-align:left">Image chunein ya nayi upload karein.</p>'+
+    (imgs.length?'<div class="media-grid" style="max-height:46vh;overflow-y:auto">'+imgs.map(function(m){
+      return '<button type="button" class="media-item" data-pick="'+m.id+'"><span class="mthumb"><img src="'+m.data+'" alt=""></span>'+
+        '<span class="mname" style="display:block">'+esc(m.name)+'</span></button>';}).join("")+'</div>'
+      :emptyState("Media library khaali hai","Pehle image upload karein, phir yahan se chun sakenge.","image"))+
+    '<div style="display:flex;gap:10px;margin-top:20px;flex-wrap:wrap">'+
+    '<label class="btn primary small" style="cursor:pointer">'+icon("plus","sm")+' Nayi Image Upload'+
+    '<input type="file" accept="image/*" id="pickerUpload" hidden></label>'+
+    '<button class="btn ghost small" id="pickerClose">Band Karein</button></div>',true);
+  bg.querySelector("#pickerClose").onclick=closeModal;
+  bg.querySelectorAll("[data-pick]").forEach(function(b){b.onclick=function(){
+    var item=DB.media.filter(function(m){return m.id===b.dataset.pick;})[0];
+    closeModal();if(item)cb(item);};});
+  var up=bg.querySelector("#pickerUpload");
+  up.onchange=function(){if(!up.files[0])return;var file=up.files[0];
+    readFileAsDataURL(file,function(data){
+      var item={id:uid(),name:file.name,type:file.type,size:file.size,data:data,at:new Date().toISOString()};
+      DB.media.unshift(item);logAct("Media upload: "+file.name,"image");saveDB();
+      closeModal();cb(item);});};
+}
+function categoryOptions(selected){
+  return '<option value="">— Category Chunein —</option>'+DB.categories.map(function(c){
+    return '<option value="'+c.id+'"'+(selected===c.id?" selected":"")+'>'+esc(c.name)+'</option>';}).join("");
+}
+function val(id){var e=document.getElementById(id);return e?e.value.trim():"";}
+
+/* ---------- Admin: posts ---------- */
+function pagePostEditor(existing){
+  var p=existing||{title:"",excerpt:"",content:"",image:"",category:"",tags:[],date:new Date().toISOString().slice(0,10),
+    seoTitle:"",seoDesc:"",videoUrl:"",downloadUrl:"",featured:false,status:"draft"};
+  var h='<form class="panel" id="postForm">'+
+    '<label class="f"><span>Post Title *</span><input class="inp" id="pfTitle" value="'+esc(p.title)+'" placeholder="Post ka title likhein" required></label>'+
+    '<label class="f"><span>Short Description</span><textarea class="inp" id="pfExcerpt" style="min-height:76px" placeholder="Post ki mukhtasar tafseel (card par nazar aayegi)">'+esc(p.excerpt)+'</textarea></label>'+
+    imageFieldHTML("pfImage","Featured Image",p.image,"Image upload karein ya media library se chunein.")+
+    '<label class="f"><span>Full Content</span></label>'+
+    '<div class="editor-tools">'+
+      '<button type="button" data-md="h2">Heading</button><button type="button" data-md="h3">Sub-heading</button>'+
+      '<button type="button" data-md="bold">Bold</button><button type="button" data-md="italic">Italic</button>'+
+      '<button type="button" data-md="list">List</button><button type="button" data-md="quote">Quote</button>'+
+      '<button type="button" data-md="link">Link</button><button type="button" data-md="image">Image</button>'+
+      '<button type="button" data-md="video">YouTube Video</button></div>'+
+    '<textarea class="inp" id="pfContent" style="min-height:300px;margin-bottom:16px" placeholder="Poora article yahan likhein... Har naya paragraph nayi line se shuru karein. ## se heading, **bold**, - se list banti hai.">'+esc(p.content)+'</textarea>'+
+    '<div class="frow">'+
+    '<label class="f"><span>Category *</span><select class="inp" id="pfCategory">'+categoryOptions(p.category)+'</select>'+
+    '<small>Category na ho to pehle Categories page se banayein.</small></label>'+
+    '<label class="f"><span>Tags (comma se alag karein)</span><input class="inp" id="pfTags" value="'+esc((p.tags||[]).join(", "))+'" placeholder="AI, ChatGPT, Tutorial"></label></div>'+
+    '<div class="frow">'+
+    '<label class="f"><span>Publication Date</span><input class="inp" id="pfDate" type="date" value="'+esc((p.date||"").slice(0,10))+'"></label>'+
+    '<label class="check" style="align-self:end"><input type="checkbox" id="pfFeatured" '+(p.featured?"checked":"")+'> Featured Post banayein</label></div>'+
+    '<div class="frow">'+
+    '<label class="f"><span>Video Embed (YouTube URL)</span><input class="inp" id="pfVideo" value="'+esc(p.videoUrl||"")+'" placeholder="https://www.youtube.com/watch?v=..."></label>'+
+    '<label class="f"><span>Download Link</span><input class="inp" id="pfDownload" value="'+esc(p.downloadUrl||"")+'" placeholder="https://..."></label></div>'+
+    '<div class="frow">'+
+    '<label class="f"><span>SEO Title</span><input class="inp" id="pfSeoTitle" value="'+esc(p.seoTitle||"")+'" placeholder="Search engine ke liye title"></label>'+
+    '<label class="f"><span>SEO Description</span><input class="inp" id="pfSeoDesc" value="'+esc(p.seoDesc||"")+'" placeholder="Search engine ke liye description"></label></div>'+
+    '<div class="form-actions">'+
+    '<button class="btn primary" type="button" id="pfPublish">'+icon("check","sm")+' '+(existing?"Update & Publish":"Publish Karein")+'</button>'+
+    '<button class="btn ghost" type="button" id="pfDraft">'+icon("edit","sm")+' Save Draft</button>'+
+    '<button class="btn ghost" type="button" id="pfPreview">'+icon("eye","sm")+' Preview</button>'+
+    '<a class="btn ghost" href="#/admin/posts">Cancel</a></div></form>';
+  setTimeout(function(){
+    bindImageField("pfImage");
+    var ta=document.getElementById("pfContent");
+    document.querySelectorAll("[data-md]").forEach(function(b){b.onclick=function(){
+      var kind=b.dataset.md,s=ta.selectionStart,e=ta.selectionEnd,sel=ta.value.slice(s,e)||"text",ins="";
+      if(kind==="h2")ins="\n## "+sel+"\n";
+      else if(kind==="h3")ins="\n### "+sel+"\n";
+      else if(kind==="bold")ins="**"+sel+"**";
+      else if(kind==="italic")ins="*"+sel+"*";
+      else if(kind==="list")ins="\n- "+sel+"\n- Doosra point\n";
+      else if(kind==="quote")ins="\n> "+sel+"\n";
+      else if(kind==="link")ins="["+sel+"](https://example.com)";
+      else if(kind==="video")ins="\nhttps://www.youtube.com/watch?v=VIDEO_ID\n";
+      else if(kind==="image"){openMediaPicker(function(item){
+        ta.value=ta.value.slice(0,s)+"\n!["+item.name+"]("+item.data+")\n"+ta.value.slice(e);ta.focus();});return;}
+      ta.value=ta.value.slice(0,s)+ins+ta.value.slice(e);ta.focus();
+    };});
+    function collect(status){
+      var title=val("pfTitle");
+      if(!title){toast("Post ka title zaroor likhein.");document.getElementById("pfTitle").focus();return null;}
+      var cat=val("pfCategory");
+      if(!cat){toast("Category chunein.");document.getElementById("pfCategory").focus();return null;}
+      return {title:title,excerpt:val("pfExcerpt"),content:document.getElementById("pfContent").value,
+        image:document.getElementById("pfImage").value,category:cat,
+        tags:val("pfTags").split(",").map(function(t){return t.trim();}).filter(Boolean),
+        date:val("pfDate")||new Date().toISOString().slice(0,10),
+        seoTitle:val("pfSeoTitle"),seoDesc:val("pfSeoDesc"),
+        videoUrl:val("pfVideo"),downloadUrl:val("pfDownload"),
+        featured:document.getElementById("pfFeatured").checked,status:status};
+    }
+    function save(status){
+      var data=collect(status);if(!data)return;
+      if(existing){
+        Object.assign(existing,data);
+        logAct("Post update hui: "+data.title,"edit");
+      }else{
+        data.id=uid();data.views=0;data.createdAt=new Date().toISOString();
+        DB.posts.unshift(data);
+        logAct((status==="published"?"Post publish hui: ":"Draft save hua: ")+data.title,"layers");
+      }
+      if(saveDB()){
+        toast(status==="published"?"Post publish ho gayi! Website par nazar aa rahi hai.":"Draft save ho gaya.");
+        location.hash="#/admin/posts";
+      }
+    }
+    document.getElementById("pfPublish").onclick=function(){save("published");};
+    document.getElementById("pfDraft").onclick=function(){save("draft");};
+    document.getElementById("pfPreview").onclick=function(){
+      var data=collect("draft");if(!data)return;
+      openModal('<span class="tag">'+esc(catName(data.category))+'</span>'+
+        '<h2 style="text-align:left;margin:14px 0">'+esc(data.title)+'</h2>'+
+        (data.image?'<img src="'+data.image+'" alt="" style="border-radius:14px;margin-bottom:18px;width:100%">':"")+
+        (data.excerpt?'<p style="color:var(--muted);font-size:17px">'+esc(data.excerpt)+'</p>':"")+
+        '<div class="prose">'+renderContent(data.content)+'</div>'+
+        '<div style="margin-top:22px;text-align:right"><button class="btn ghost" onclick="closeModal()">Band Karein</button></div>',true);
+    };
+  },0);
+  return h;
+}
+var adminListState={q:"",filter:""};
+function pageManagePosts(){
+  var posts=DB.posts.slice().sort(function(a,b){return new Date(b.createdAt)-new Date(a.createdAt);});
+  var filtered=posts.filter(function(p){
+    if(adminListState.filter==="published"&&p.status!=="published")return false;
+    if(adminListState.filter==="draft"&&p.status!=="draft")return false;
+    if(adminListState.filter==="featured"&&!p.featured)return false;
+    if(adminListState.q&&p.title.toLowerCase().indexOf(adminListState.q.toLowerCase())<0)return false;
+    return true;
+  });
+  var h='<div class="toolbar"><div class="grow"><input class="inp" id="mpSearch" type="search" placeholder="Post search karein..." value="'+esc(adminListState.q)+'"></div>'+
+    '<select class="inp" id="mpFilter" style="max-width:220px">'+
+    [["","Sab Posts"],["published","Published"],["draft","Drafts"],["featured","Featured"]].map(function(o){
+      return '<option value="'+o[0]+'"'+(adminListState.filter===o[0]?" selected":"")+'>'+o[1]+'</option>';}).join("")+
+    '</select><a class="btn primary" href="#/admin/new-post">'+icon("plus","sm")+' Nayi Post</a></div>';
+  if(!filtered.length){
+    h+=emptyState("Koi post nahi mili",posts.length?"Search ya filter badal kar dekhein.":"Abhi koi post nahi banayi gayi. Pehli post banayein!","layers");
+  }else{
+    h+='<div class="tbl-wrap"><table class="tbl"><thead><tr><th>Post</th><th>Category</th><th>Status</th><th>Date</th><th>Views</th><th>Actions</th></tr></thead><tbody>'+
+      filtered.map(function(p){
+        return '<tr><td><div class="tcell"><span class="tthumb">'+(p.image?'<img src="'+p.image+'" alt="">':icon("image","sm"))+'</span>'+
+          '<span style="min-width:0"><b>'+esc(p.title)+'</b><small>'+esc(p.excerpt||"")+'</small></span></div></td>'+
+          '<td>'+esc(catName(p.category))+'</td>'+
+          '<td><span class="badge '+(p.status==="published"?"pub":"draft")+'">'+(p.status==="published"?"Published":"Draft")+'</span>'+
+          (p.featured?' <span class="badge feat">Featured</span>':"")+'</td>'+
+          '<td>'+fmtDate(p.date||p.createdAt)+'</td><td>'+(p.views||0)+'</td>'+
+          '<td><span class="rowbtns">'+
+          (p.status==="published"?'<a class="iconbtn" href="#/post/'+p.id+'" title="Website par dekhein">'+icon("eye","sm")+'</a>':"")+
+          '<a class="iconbtn" href="#/admin/edit-post/'+p.id+'" title="Edit karein">'+icon("edit","sm")+'</a>'+
+          '<button class="iconbtn" data-post-feat="'+p.id+'" title="Featured on/off">'+icon("star","sm")+'</button>'+
+          '<button class="iconbtn" data-post-toggle="'+p.id+'" title="'+(p.status==="published"?"Unpublish karein":"Publish karein")+'">'+icon(p.status==="published"?"x":"check","sm")+'</button>'+
+          '<button class="iconbtn del" data-post-del="'+p.id+'" title="Delete karein">'+icon("trash","sm")+'</button>'+
+          '</span></td></tr>';
+      }).join("")+'</tbody></table></div>';
+  }
+  setTimeout(function(){
+    var s=document.getElementById("mpSearch"),f=document.getElementById("mpFilter");
+    if(s)s.addEventListener("input",function(){adminListState.q=s.value;rerenderKeepFocus("mpSearch");});
+    if(f)f.addEventListener("change",function(){adminListState.filter=f.value;render();});
+    document.querySelectorAll("[data-post-feat]").forEach(function(b){b.onclick=function(){
+      var p=DB.posts.filter(function(x){return x.id===b.dataset.postFeat;})[0];
+      if(p){p.featured=!p.featured;saveDB();render();toast(p.featured?"Post featured ho gayi.":"Featured hata diya gaya.");}};});
+    document.querySelectorAll("[data-post-toggle]").forEach(function(b){b.onclick=function(){
+      var p=DB.posts.filter(function(x){return x.id===b.dataset.postToggle;})[0];
+      if(p){p.status=p.status==="published"?"draft":"published";
+        logAct("Post "+(p.status==="published"?"publish":"unpublish")+" hui: "+p.title,"layers");
+        saveDB();render();toast(p.status==="published"?"Post publish ho gayi.":"Post draft mein chali gayi.");}};});
+    document.querySelectorAll("[data-post-del]").forEach(function(b){b.onclick=function(){
+      var p=DB.posts.filter(function(x){return x.id===b.dataset.postDel;})[0];
+      confirmBox("Post Delete Karein?",'"'+(p?p.title:"")+'" hamesha ke liye delete ho jayegi.',"Delete Karein",function(){
+        DB.posts=DB.posts.filter(function(x){return x.id!==b.dataset.postDel;});
+        logAct("Post delete hui: "+(p?p.title:""),"trash");saveDB();render();toast("Post delete ho gayi.");});};});
+  },0);
+  return h;
+}
+
+/* ---------- Admin: downloads ---------- */
+function pageDownloadEditor(existing){
+  var d=existing||{name:"",description:"",category:"",thumbnail:"",fileData:"",fileName:"",externalUrl:"",fileType:"",fileSize:""};
+  var h='<form class="panel" id="dlForm">'+
+    '<label class="f"><span>File Name *</span><input class="inp" id="dfName" value="'+esc(d.name)+'" placeholder="Masalan: ChatGPT Prompt Pack" required></label>'+
+    '<label class="f"><span>Description</span><textarea class="inp" id="dfDesc" style="min-height:90px" placeholder="File ki tafseel likhein">'+esc(d.description)+'</textarea></label>'+
+    imageFieldHTML("dfThumb","Thumbnail",d.thumbnail)+
+    '<label class="f"><span>Category *</span><select class="inp" id="dfCategory">'+categoryOptions(d.category)+'</select></label>'+
+    '<label class="f"><span>Actual File Upload</span></label>'+
+    '<div class="upload-box" style="margin-bottom:16px" id="dfFileBox">'+
+      (d.fileName?'<div>'+icon("file","lg")+'<div><b>'+esc(d.fileName)+'</b></div><small style="color:var(--faint)">'+esc(fmtSize(d.fileSize))+'</small></div>'
+        :'<div style="color:var(--faint)">'+icon("download","lg")+'<div>Abhi koi file upload nahi</div></div>')+
+      '<div class="row"><label class="btn ghost small" style="cursor:pointer">'+icon("plus","sm")+' File Chunein'+
+      '<input type="file" id="dfFile" hidden></label>'+
+      '<button type="button" class="btn ghost small" id="dfMedia">'+icon("folder","sm")+' Media Library Se Chunein</button></div>'+
+      '<small style="display:block;margin-top:10px;color:var(--faint)">File browser storage mein save hogi — chhoti files (2 MB tak) behtar rehti hain. Bari files ke liye external URL istemal karein.</small></div>'+
+    '<input type="hidden" id="dfFileData" value="">'+
+    '<label class="f"><span>Ya External Download URL</span><input class="inp" id="dfUrl" value="'+esc(d.externalUrl||"")+'" placeholder="https://drive.google.com/..."></label>'+
+    '<div class="frow">'+
+    '<label class="f"><span>File Type</span><input class="inp" id="dfType" value="'+esc(d.fileType||"")+'" placeholder="ZIP, PDF, APK..."></label>'+
+    '<label class="f"><span>File Size</span><input class="inp" id="dfSize" value="'+esc(typeof d.fileSize==="string"?d.fileSize:"")+'" placeholder="Masalan: 5 MB"></label></div>'+
+    '<div class="form-actions"><button class="btn primary" type="button" id="dfSave">'+icon("check","sm")+' '+(existing?"Update Karein":"Download Add Karein")+'</button>'+
+    '<a class="btn ghost" href="#/admin/downloads">Cancel</a></div></form>';
+  setTimeout(function(){
+    bindImageField("dfThumb");
+    var fileData=d.fileData||"",fileName=d.fileName||"",fileSize=d.fileSize||"";
+    var fi=document.getElementById("dfFile");
+    fi.onchange=function(){
+      if(!fi.files[0])return;var file=fi.files[0];
+      if(file.size>3*1024*1024){toast("File bohat bari hai (3 MB se zyada). External URL istemal karein.");return;}
+      readFileAsDataURL(file,function(data){
+        fileData=data;fileName=file.name;fileSize=file.size;
+        if(!val("dfType"))document.getElementById("dfType").value=(file.name.split(".").pop()||"").toUpperCase();
+        document.getElementById("dfSize").value=fmtSize(file.size);
+        document.getElementById("dfFileBox").firstChild.innerHTML='<div>'+icon("file","lg")+'<div><b>'+esc(file.name)+'</b></div><small style="color:var(--faint)">'+fmtSize(file.size)+'</small></div>';
+        toast("File tayyar hai: "+file.name);
+      });
+    };
+    document.getElementById("dfMedia").onclick=function(){
+      var items=DB.media;
+      if(!items.length){toast("Media library khaali hai. Pehle Media Library mein file upload karein.");return;}
+      var bg=openModal('<h2 style="text-align:left">Media Library</h2><p class="sub" style="text-align:left">File chunein.</p>'+
+        '<div class="media-grid" style="max-height:46vh;overflow-y:auto">'+items.map(function(m){
+          return '<button type="button" class="media-item" data-pick="'+m.id+'"><span class="mthumb">'+
+            ((m.type||"").indexOf("image")===0?'<img src="'+m.data+'" alt="">':icon("file","lg"))+'</span>'+
+            '<span class="mname" style="display:block">'+esc(m.name)+'</span>'+
+            '<span class="mmeta" style="display:block">'+esc(fmtSize(m.size))+'</span></button>';}).join("")+'</div>'+
+        '<div style="margin-top:18px;text-align:right"><button class="btn ghost small" id="pkClose">Band Karein</button></div>',true);
+      bg.querySelector("#pkClose").onclick=closeModal;
+      bg.querySelectorAll("[data-pick]").forEach(function(b){b.onclick=function(){
+        var item=DB.media.filter(function(m){return m.id===b.dataset.pick;})[0];
+        if(item){fileData=item.data;fileName=item.name;fileSize=item.size;
+          document.getElementById("dfSize").value=fmtSize(item.size);
+          if(!val("dfType"))document.getElementById("dfType").value=(item.name.split(".").pop()||"").toUpperCase();
+          toast("File chun li gayi: "+item.name);}
+        closeModal();};});
+    };
+    document.getElementById("dfSave").onclick=function(){
+      var name=val("dfName");if(!name){toast("File ka naam zaroor likhein.");return;}
+      var cat=val("dfCategory");if(!cat){toast("Category chunein.");return;}
+      var url=val("dfUrl");
+      if(!fileData&&!url){toast("File upload karein ya external URL dein.");return;}
+      var data={name:name,description:val("dfDesc"),category:cat,
+        thumbnail:document.getElementById("dfThumb").value,
+        fileData:fileData,fileName:fileName,externalUrl:url,
+        fileType:val("dfType"),fileSize:val("dfSize")||fileSize};
+      if(existing){Object.assign(existing,data);logAct("Download update hua: "+name,"download");}
+      else{data.id=uid();data.downloads=0;data.createdAt=new Date().toISOString();
+        DB.downloads.unshift(data);logAct("Naya download add hua: "+name,"download");}
+      if(saveDB()){toast("Download save ho gaya! Website par nazar aa raha hai.");location.hash="#/admin/downloads";}
+    };
+  },0);
+  return h;
+}
+function pageManageDownloads(){
+  var dls=sortedDownloads();
+  var h='<div class="toolbar"><div class="grow"><input class="inp" id="mdSearch" type="search" placeholder="Download search karein..." value="'+esc(adminListState.q)+'"></div>'+
+    '<a class="btn primary" href="#/admin/new-download">'+icon("plus","sm")+' Naya Download</a></div>';
+  var filtered=dls.filter(function(d){return !adminListState.q||d.name.toLowerCase().indexOf(adminListState.q.toLowerCase())>=0;});
+  if(!filtered.length)h+=emptyState("Koi download nahi mila",dls.length?"Search badal kar dekhein.":"Abhi koi file add nahi hui. Pehli file upload karein!","download");
+  else h+='<div class="tbl-wrap"><table class="tbl"><thead><tr><th>File</th><th>Category</th><th>Type / Size</th><th>Downloads</th><th>Actions</th></tr></thead><tbody>'+
+    filtered.map(function(d){
+      return '<tr><td><div class="tcell"><span class="tthumb">'+(d.thumbnail?'<img src="'+d.thumbnail+'" alt="">':icon("download","sm"))+'</span>'+
+        '<span style="min-width:0"><b>'+esc(d.name)+'</b><small>'+esc(d.fileName||d.externalUrl||"")+'</small></span></div></td>'+
+        '<td>'+esc(catName(d.category))+'</td><td>'+esc(d.fileType||"—")+'<br><small style="color:var(--faint)">'+esc(fmtSize(d.fileSize))+'</small></td>'+
+        '<td>'+(d.downloads||0)+'</td><td><span class="rowbtns">'+
+        '<a class="iconbtn" href="#/download/'+d.id+'" title="Website par dekhein">'+icon("eye","sm")+'</a>'+
+        '<a class="iconbtn" href="#/admin/edit-download/'+d.id+'" title="Edit karein">'+icon("edit","sm")+'</a>'+
+        '<button class="iconbtn del" data-dl-del="'+d.id+'" title="Delete karein">'+icon("trash","sm")+'</button>'+
+        '</span></td></tr>';
+    }).join("")+'</tbody></table></div>';
+  setTimeout(function(){
+    var s=document.getElementById("mdSearch");
+    if(s)s.addEventListener("input",function(){adminListState.q=s.value;rerenderKeepFocus("mdSearch");});
+    document.querySelectorAll("[data-dl-del]").forEach(function(b){b.onclick=function(){
+      var d=DB.downloads.filter(function(x){return x.id===b.dataset.dlDel;})[0];
+      confirmBox("Download Delete Karein?",'"'+(d?d.name:"")+'" hamesha ke liye delete ho jayega.',"Delete Karein",function(){
+        DB.downloads=DB.downloads.filter(function(x){return x.id!==b.dataset.dlDel;});
+        logAct("Download delete hua: "+(d?d.name:""),"trash");saveDB();render();toast("Download delete ho gaya.");});};});
+  },0);
+  return h;
+}
+
+/* ---------- Admin: videos ---------- */
+function pageVideoEditor(existing){
+  var v=existing||{title:"",description:"",category:"",url:"",thumbnail:""};
+  var h='<form class="panel">'+
+    '<label class="f"><span>Video Title *</span><input class="inp" id="vfTitle" value="'+esc(v.title)+'" placeholder="Video ka title likhein" required></label>'+
+    '<label class="f"><span>YouTube / Video URL *</span><input class="inp" id="vfUrl" value="'+esc(v.url)+'" placeholder="https://www.youtube.com/watch?v=...">'+
+    '<small>YouTube link dein to video website par hi chalegi aur thumbnail khud aa jayega.</small></label>'+
+    '<div id="vfPreview"></div>'+
+    '<label class="f"><span>Description</span><textarea class="inp" id="vfDesc" style="min-height:100px" placeholder="Video ki tafseel likhein">'+esc(v.description)+'</textarea></label>'+
+    imageFieldHTML("vfThumb","Thumbnail (optional)",v.thumbnail,"Khali chhorein to YouTube thumbnail istemal hoga.")+
+    '<label class="f"><span>Category *</span><select class="inp" id="vfCategory">'+categoryOptions(v.category)+'</select></label>'+
+    '<div class="form-actions"><button class="btn primary" type="button" id="vfSave">'+icon("check","sm")+' '+(existing?"Update Karein":"Video Add Karein")+'</button>'+
+    '<a class="btn ghost" href="#/admin/videos">Cancel</a></div></form>';
+  setTimeout(function(){
+    bindImageField("vfThumb");
+    var urlInp=document.getElementById("vfUrl"),prev=document.getElementById("vfPreview");
+    function showPrev(){var id=ytId(urlInp.value);
+      prev.innerHTML=id?'<div class="embed" style="max-width:560px"><iframe src="https://www.youtube.com/embed/'+id+'" title="Preview" allowfullscreen></iframe></div>':"";}
+    urlInp.addEventListener("input",showPrev);showPrev();
+    document.getElementById("vfSave").onclick=function(){
+      var title=val("vfTitle");if(!title){toast("Video ka title zaroor likhein.");return;}
+      var url=val("vfUrl");if(!url){toast("Video ka URL zaroor dein.");return;}
+      var cat=val("vfCategory");if(!cat){toast("Category chunein.");return;}
+      var data={title:title,url:url,description:val("vfDesc"),category:cat,
+        thumbnail:document.getElementById("vfThumb").value};
+      if(existing){Object.assign(existing,data);logAct("Video update hui: "+title,"video");}
+      else{data.id=uid();data.views=0;data.createdAt=new Date().toISOString();
+        DB.videos.unshift(data);logAct("Nayi video add hui: "+title,"video");}
+      if(saveDB()){toast("Video save ho gayi! Website par nazar aa rahi hai.");location.hash="#/admin/videos";}
+    };
+  },0);
+  return h;
+}
+function pageManageVideos(){
+  var vids=sortedVideos();
+  var h='<div class="toolbar"><div class="grow"><input class="inp" id="mvSearch" type="search" placeholder="Video search karein..." value="'+esc(adminListState.q)+'"></div>'+
+    '<a class="btn primary" href="#/admin/new-video">'+icon("plus","sm")+' Nayi Video</a></div>';
+  var filtered=vids.filter(function(v){return !adminListState.q||v.title.toLowerCase().indexOf(adminListState.q.toLowerCase())>=0;});
+  if(!filtered.length)h+=emptyState("Koi video nahi mili",vids.length?"Search badal kar dekhein.":"Abhi koi video add nahi hui. Pehli video add karein!","video");
+  else h+='<div class="tbl-wrap"><table class="tbl"><thead><tr><th>Video</th><th>Category</th><th>Date</th><th>Views</th><th>Actions</th></tr></thead><tbody>'+
+    filtered.map(function(v){var t=videoThumb(v);
+      return '<tr><td><div class="tcell"><span class="tthumb">'+(t?'<img src="'+t+'" alt="">':icon("video","sm"))+'</span>'+
+        '<span style="min-width:0"><b>'+esc(v.title)+'</b><small>'+esc(v.url)+'</small></span></div></td>'+
+        '<td>'+esc(catName(v.category))+'</td><td>'+fmtDate(v.createdAt)+'</td><td>'+(v.views||0)+'</td>'+
+        '<td><span class="rowbtns"><a class="iconbtn" href="#/video/'+v.id+'" title="Website par dekhein">'+icon("eye","sm")+'</a>'+
+        '<a class="iconbtn" href="#/admin/edit-video/'+v.id+'" title="Edit karein">'+icon("edit","sm")+'</a>'+
+        '<button class="iconbtn del" data-vid-del="'+v.id+'" title="Delete karein">'+icon("trash","sm")+'</button></span></td></tr>';
+    }).join("")+'</tbody></table></div>';
+  setTimeout(function(){
+    var s=document.getElementById("mvSearch");
+    if(s)s.addEventListener("input",function(){adminListState.q=s.value;rerenderKeepFocus("mvSearch");});
+    document.querySelectorAll("[data-vid-del]").forEach(function(b){b.onclick=function(){
+      var v=DB.videos.filter(function(x){return x.id===b.dataset.vidDel;})[0];
+      confirmBox("Video Delete Karein?",'"'+(v?v.title:"")+'" hamesha ke liye delete ho jayegi.',"Delete Karein",function(){
+        DB.videos=DB.videos.filter(function(x){return x.id!==b.dataset.vidDel;});
+        logAct("Video delete hui: "+(v?v.title:""),"trash");saveDB();render();toast("Video delete ho gayi.");});};});
+  },0);
+  return h;
+}
+
+/* ---------- Admin: categories ---------- */
+function pageAdminCategories(){
+  var h='<div class="dash-cols" style="grid-template-columns:1fr 1.6fr"><form class="panel" id="catForm"><h3 id="catFormTitle">Nayi Category Banayein</h3>'+
+    '<input type="hidden" id="cfId" value="">'+
+    '<label class="f"><span>Category Naam *</span><input class="inp" id="cfName" placeholder="Masalan: AI Tools" required></label>'+
+    '<label class="f"><span>Description</span><input class="inp" id="cfDesc" placeholder="Category ki mukhtasar tafseel"></label>'+
+    '<label class="f"><span>Icon</span><select class="inp" id="cfIcon">'+
+      CAT_ICONS.map(function(i){return '<option value="'+i+'">'+i+'</option>';}).join("")+'</select></label>'+
+    imageFieldHTML("cfImage","Category Image (optional)","")+
+    '<div class="form-actions" style="margin-top:6px;padding-top:16px">'+
+    '<button class="btn primary" type="button" id="cfSave">'+icon("check","sm")+' Save Karein</button>'+
+    '<button class="btn ghost" type="button" id="cfReset">Reset</button></div></form>';
+  h+='<div>'+(DB.categories.length?'<div class="tbl-wrap"><table class="tbl" style="min-width:420px"><thead><tr><th>Category</th><th>Items</th><th>Actions</th></tr></thead><tbody>'+
+    DB.categories.map(function(c){
+      var n=DB.posts.filter(function(p){return p.category===c.id;}).length+
+            DB.videos.filter(function(v){return v.category===c.id;}).length+
+            DB.downloads.filter(function(d){return d.category===c.id;}).length;
+      return '<tr><td><div class="tcell"><span class="tthumb" style="width:44px;height:44px;border-radius:11px">'+
+        (c.image?'<img src="'+c.image+'" alt="">':icon(c.icon||"grid"))+'</span>'+
+        '<span><b>'+esc(c.name)+'</b><small>'+esc(c.desc||"")+'</small></span></div></td>'+
+        '<td>'+n+'</td><td><span class="rowbtns">'+
+        '<a class="iconbtn" href="#/category/'+c.id+'" title="Website par dekhein">'+icon("eye","sm")+'</a>'+
+        '<button class="iconbtn" data-cat-edit="'+c.id+'" title="Edit karein">'+icon("edit","sm")+'</button>'+
+        '<button class="iconbtn del" data-cat-del="'+c.id+'" title="Delete karein">'+icon("trash","sm")+'</button>'+
+        '</span></td></tr>';
+    }).join("")+'</tbody></table></div>'
+    :emptyState("Abhi koi category nahi","Left side se pehli category banayein.","grid"))+'</div></div>';
+  setTimeout(function(){
+    bindImageField("cfImage");
+    function resetForm(){
+      document.getElementById("cfId").value="";
+      document.getElementById("cfName").value="";
+      document.getElementById("cfDesc").value="";
+      document.getElementById("cfIcon").value="bot";
+      document.getElementById("cfImage").value="";
+      document.getElementById("catFormTitle").textContent="Nayi Category Banayein";
+      render();
+    }
+    document.getElementById("cfReset").onclick=resetForm;
+    document.getElementById("cfSave").onclick=function(){
+      var name=val("cfName");if(!name){toast("Category ka naam zaroor likhein.");return;}
+      var id=document.getElementById("cfId").value;
+      var data={name:name,desc:val("cfDesc"),icon:val("cfIcon")||"grid",
+        image:document.getElementById("cfImage").value};
+      if(id){var c=catById(id);if(c)Object.assign(c,data);logAct("Category update hui: "+name,"grid");}
+      else{data.id="cat-"+slugify(name)+"-"+uid().slice(-4);DB.categories.push(data);
+        logAct("Nayi category bani: "+name,"grid");}
+      if(saveDB()){toast("Category save ho gayi.");render();}
+    };
+    document.querySelectorAll("[data-cat-edit]").forEach(function(b){b.onclick=function(){
+      var c=catById(b.dataset.catEdit);if(!c)return;
+      document.getElementById("cfId").value=c.id;
+      document.getElementById("cfName").value=c.name;
+      document.getElementById("cfDesc").value=c.desc||"";
+      document.getElementById("cfIcon").value=c.icon||"grid";
+      document.getElementById("cfImage").value=c.image||"";
+      document.getElementById("catFormTitle").textContent="Category Edit Karein: "+c.name;
+      window.scrollTo({top:0,behavior:"smooth"});
+      document.getElementById("cfName").focus();
+    };});
+    document.querySelectorAll("[data-cat-del]").forEach(function(b){b.onclick=function(){
+      var c=catById(b.dataset.catDel);
+      confirmBox("Category Delete Karein?",'"'+(c?c.name:"")+'" delete ho jayegi. Is category ki posts/videos/downloads delete nahi hongi, lekin unki category khali ho jayegi.',"Delete Karein",function(){
+        DB.categories=DB.categories.filter(function(x){return x.id!==b.dataset.catDel;});
+        logAct("Category delete hui: "+(c?c.name:""),"trash");saveDB();render();toast("Category delete ho gayi.");});};});
+  },0);
+  return h;
+}
+
+/* ---------- Admin: media library ---------- */
+function pageAdminMedia(){
+  var h='<div class="panel" style="margin-bottom:22px"><h3>Media Upload Karein</h3>'+
+    '<div class="upload-box">'+icon("image","lg")+
+    '<div style="margin:8px 0">Images, thumbnails, documents, ZIP, PDF — sab upload ho sakte hain.</div>'+
+    '<div class="row"><label class="btn primary small" style="cursor:pointer">'+icon("plus","sm")+' Files Chunein'+
+    '<input type="file" id="mediaUpload" multiple hidden></label></div>'+
+    '<small style="display:block;margin-top:10px;color:var(--faint)">Files browser storage mein save hoti hain — har file 3 MB tak rakhein.</small></div></div>';
+  if(!DB.media.length)h+=emptyState("Media library khaali hai","Upar se pehli file upload karein. Upload ki gayi images post aur download banate waqt chun sakenge.","image");
+  else h+='<div class="media-grid">'+DB.media.map(function(m){
+    var isImg=(m.type||"").indexOf("image")===0;
+    return '<div class="media-item"><span class="mthumb" style="display:grid">'+(isImg?'<img src="'+m.data+'" alt="">':icon("file","lg"))+'</span>'+
+      '<span class="mname" style="display:block">'+esc(m.name)+'</span>'+
+      '<span class="mmeta" style="display:block">'+esc(fmtSize(m.size))+' · '+fmtDate(m.at)+'</span>'+
+      '<span class="rowbtns" style="padding:0 12px 12px">'+
+      '<a class="iconbtn" href="'+m.data+'" download="'+esc(m.name)+'" title="Download karein">'+icon("download","sm")+'</a>'+
+      '<button class="iconbtn del" data-media-del="'+m.id+'" title="Delete karein">'+icon("trash","sm")+'</button></span></div>';
+  }).join("")+'</div>';
+  setTimeout(function(){
+    var up=document.getElementById("mediaUpload");
+    up.onchange=function(){
+      var files=Array.prototype.slice.call(up.files);if(!files.length)return;
+      var done=0;
+      files.forEach(function(file){
+        if(file.size>3*1024*1024){toast(file.name+" bohat bari hai (3 MB se zyada), skip kar di.");done++;return;}
+        readFileAsDataURL(file,function(data){
+          DB.media.unshift({id:uid(),name:file.name,type:file.type,size:file.size,data:data,at:new Date().toISOString()});
+          done++;
+          if(done>=files.length){logAct(files.length+" media file(s) upload huin","image");
+            if(saveDB()){toast("Media upload ho gaya!");render();}}
+        });
+      });
+    };
+    document.querySelectorAll("[data-media-del]").forEach(function(b){b.onclick=function(){
+      var m=DB.media.filter(function(x){return x.id===b.dataset.mediaDel;})[0];
+      confirmBox("File Delete Karein?",'"'+(m?m.name:"")+'" media library se delete ho jayegi.',"Delete Karein",function(){
+        DB.media=DB.media.filter(function(x){return x.id!==b.dataset.mediaDel;});
+        saveDB();render();toast("File delete ho gayi.");});};});
+  },0);
+  return h;
+}
+
+/* ---------- Admin: website settings ---------- */
+function pageAdminSettings(){
+  var s=DB.settings;
+  var h='<form class="panel" style="margin-bottom:22px"><h3>Branding</h3>'+
+    '<label class="f"><span>Website Naam</span><input class="inp" id="wsName" value="'+esc(s.siteName)+'"></label>'+
+    '<label class="f"><span>Website URL (Share Links Ke Liye)</span><input class="inp" id="wsSiteUrl" value="'+esc(s.siteUrl||"")+'" placeholder="https://abdullahai.net">'+
+    '<small>Hosting par upload karne ke baad apna domain yahan likhein — share aur copy-link buttons isi se sahi link banayenge.</small></label>'+
+    '<div class="frow"><div>'+imageFieldHTML("wsLogo","Logo",s.logo,"Header mein nazar aayega.")+'</div>'+
+    '<div>'+imageFieldHTML("wsPhoto","Profile Photograph",s.profilePhoto,"Hero, header aur About mein nazar aayegi.")+'</div></div>'+
+    '<div class="frow">'+
+    '<label class="f"><span>Accent Color (Cyan)</span><input class="inp" type="color" id="wsAccent" value="'+esc(s.accent||"#22d3ee")+'"></label>'+
+    '<label class="f"><span>Doosra Color (Blue)</span><input class="inp" type="color" id="wsAccent2" value="'+esc(s.accent2||"#3b82f6")+'"></label></div></form>';
+  h+='<form class="panel" style="margin-bottom:22px"><h3>Homepage Content</h3>'+
+    '<label class="f"><span>Hero Badge Text</span><input class="inp" id="wsKicker" value="'+esc(s.heroKicker||"")+'"></label>'+
+    '<label class="f"><span>Hero Heading</span><input class="inp" id="wsHeading" value="'+esc(s.heroHeading||"")+'"></label>'+
+    '<label class="f"><span>Hero Description</span><textarea class="inp" id="wsHeroDesc" style="min-height:80px">'+esc(s.heroDesc||"")+'</textarea></label>'+
+    '<label class="f"><span>About Text</span><textarea class="inp" id="wsAbout" style="min-height:120px">'+esc(s.aboutText||"")+'</textarea>'+
+    '<small>## se heading aur **bold** istemal kar sakte hain.</small></label>'+
+    '<label class="f"><span>Footer Text</span><textarea class="inp" id="wsFooter" style="min-height:76px">'+esc(s.footerText||"")+'</textarea></label></form>';
+  h+='<form class="panel" style="margin-bottom:22px"><h3>Contact Maloomat</h3><div class="frow3">'+
+    '<label class="f"><span>Email</span><input class="inp" id="wsEmail" type="email" value="'+esc(s.email||"")+'" placeholder="apki@email.com"></label>'+
+    '<label class="f"><span>Phone / WhatsApp</span><input class="inp" id="wsPhone" value="'+esc(s.phone||"")+'" placeholder="+92 ..."></label>'+
+    '<label class="f"><span>Address</span><input class="inp" id="wsAddress" value="'+esc(s.address||"")+'" placeholder="Sheher, Pakistan"></label></div></form>';
+  var soc=[["youtube","YouTube Channel URL"],["facebook","Facebook Page URL"],["instagram","Instagram URL"],
+           ["twitter","X (Twitter) URL"],["telegram","Telegram URL"],["whatsapp","WhatsApp Link"]];
+  h+='<form class="panel"><h3>Social Media Links</h3><div class="frow">'+
+    soc.map(function(x){return '<label class="f"><span>'+x[1]+'</span><input class="inp" id="wsSoc_'+x[0]+'" value="'+esc(s.social[x[0]]||"")+'" placeholder="https://..."></label>';}).join("")+
+    '</div><div class="form-actions"><button class="btn primary" type="button" id="wsSave">'+icon("check","sm")+' Settings Save Karein</button>'+
+    '<a class="btn ghost" href="#/">Website Dekhein</a></div></form>';
+  setTimeout(function(){
+    bindImageField("wsLogo");bindImageField("wsPhoto");
+    document.getElementById("wsSave").onclick=function(){
+      var name=val("wsName");if(!name){toast("Website ka naam khali nahi ho sakta.");return;}
+      DB.settings.siteName=name;
+      DB.settings.siteUrl=val("wsSiteUrl");
+      DB.settings.logo=document.getElementById("wsLogo").value;
+      DB.settings.profilePhoto=document.getElementById("wsPhoto").value;
+      DB.settings.accent=document.getElementById("wsAccent").value;
+      DB.settings.accent2=document.getElementById("wsAccent2").value;
+      DB.settings.heroKicker=val("wsKicker");
+      DB.settings.heroHeading=val("wsHeading");
+      DB.settings.heroDesc=val("wsHeroDesc");
+      DB.settings.aboutText=document.getElementById("wsAbout").value;
+      DB.settings.footerText=val("wsFooter");
+      DB.settings.email=val("wsEmail");DB.settings.phone=val("wsPhone");DB.settings.address=val("wsAddress");
+      soc.forEach(function(x){DB.settings.social[x[0]]=val("wsSoc_"+x[0]);});
+      logAct("Website settings update huin","gear");
+      if(saveDB()){applyTheme();toast("Settings save ho gayin! Website update ho gayi hai.");render();}
+    };
+  },0);
+  return h;
+}
+
+/* ---------- Admin: security settings ---------- */
+function pageAdminSecurity(){
+  var rows=[
+    {key:"question",title:"Security Sawal Badlein",desc:"Login ke pehle step mein poochha jane wala sawal.",btn:"Sawal Badlein"},
+    {key:"answer",title:"Security Jawab Badlein",desc:"Security sawal ka sahi jawab (masalan aapka naam).",btn:"Jawab Badlein"},
+    {key:"access",title:"Access Code Badlein",desc:"Login ke doosre step ka code.",btn:"Access Code Badlein"},
+    {key:"security",title:"Security Code Badlein",desc:"Login ke teesre step ka code.",btn:"Security Code Badlein"}
+  ];
+  var h='<div class="panel"><h3>'+icon("shield","sm")+' Login Security</h3>'+
+    '<p style="color:var(--muted);margin-top:0">Har tabdeeli se pehle maujooda security code se verification hogi. Naye codes agle login se istemal honge.</p>'+
+    rows.map(function(r){
+      return '<div class="sec-row"><div class="grow"><b>'+r.title+'</b><p>'+r.desc+'</p></div>'+
+        '<button class="btn ghost small" data-sec="'+r.key+'">'+icon("lock","sm")+' '+r.btn+'</button></div>';
+    }).join("")+
+    '<div class="sec-row"><div class="grow"><b>Session</b><p>Login session 2 ghante baad khud khatam ho jata hai. Kaam khatam ho to logout zaroor karein.</p></div>'+
+    '<button class="btn danger small" id="secLogout">'+icon("logout","sm")+' Abhi Logout Karein</button></div></div>';
+  setTimeout(function(){
+    document.getElementById("secLogout").onclick=function(){
+      clearSession();toast("Logout ho gaya hai.");location.hash="#/";};
+    document.querySelectorAll("[data-sec]").forEach(function(b){b.onclick=function(){
+      openSecurityChange(b.dataset.sec);};});
+  },0);
+  return h;
+}
+function openSecurityChange(kind){
+  var conf={
+    question:{title:"Security Sawal Badlein",label:"Naya Security Sawal",type:"text",ph:"Masalan: Ap ka naam kya hai?"},
+    answer:{title:"Security Jawab Badlein",label:"Naya Jawab",type:"text",ph:"Naya jawab likhein"},
+    access:{title:"Access Code Badlein",label:"Naya Access Code",type:"password",ph:"Kam az kam 4 characters"},
+    security:{title:"Security Code Badlein",label:"Naya Security Code",type:"password",ph:"Kam az kam 4 characters"}
+  }[kind];
+  var bg=openModal('<div class="lock">'+icon("shield","lg")+'</div><h2>'+conf.title+'</h2>'+
+    '<p class="sub">Pehle maujooda security code se verification karein.</p>'+
+    '<div id="secErr"></div><form id="secForm">'+
+    '<label class="f"><span>Maujooda Security Code *</span><input class="inp" id="secCurrent" type="password" autocomplete="off" placeholder="Maujooda code likhein"></label>'+
+    '<label class="f"><span>'+conf.label+' *</span><input class="inp" id="secNew" type="'+conf.type+'" autocomplete="off" placeholder="'+conf.ph+'"></label>'+
+    (kind!=="question"?'<label class="f"><span>Dobara Likhein (Confirm) *</span><input class="inp" id="secConfirm" type="'+conf.type+'" autocomplete="off" placeholder="Dobara wahi likhein"></label>':"")+
+    '<button class="btn primary" type="submit" style="width:100%">'+icon("check","sm")+' Save Karein</button>'+
+    '<button class="btn ghost" type="button" id="secCancel" style="width:100%;margin-top:10px">Cancel</button></form>');
+  bg.querySelector("#secCancel").onclick=closeModal;
+  bg.querySelector("#secForm").onsubmit=function(e){
+    e.preventDefault();
+    var errBox=document.getElementById("secErr");
+    function fail(m){errBox.innerHTML='<div class="err">'+esc(m)+'</div>';}
+    var current=document.getElementById("secCurrent").value.trim();
+    if(hashStr("aan:"+current)!==DB.security.securityHash){fail("Maujooda security code ghalat hai.");return;}
+    var nv=document.getElementById("secNew").value.trim();
+    if(!nv){fail("Nayi value khali nahi ho sakti.");return;}
+    if(kind!=="question"){
+      var cf=document.getElementById("secConfirm").value.trim();
+      if(nv!==cf){fail("Dono values match nahi kartin. Dobara check karein.");return;}
+      if((kind==="access"||kind==="security")&&nv.length<4){fail("Code kam az kam 4 characters ka hona chahiye.");return;}
+    }
+    if(kind==="question")DB.security.question=nv;
+    else if(kind==="answer")DB.security.answerHash=hashStr("aan:"+nv.toLowerCase().replace(/\s+/g," "));
+    else if(kind==="access")DB.security.accessHash=hashStr("aan:"+nv);
+    else if(kind==="security")DB.security.securityHash=hashStr("aan:"+nv);
+    logAct("Security setting update hui: "+conf.title,"shield");
+    if(saveDB()){closeModal();toast("Ho gaya! Nayi setting agle login se kaam karegi.");}
+  };
+}
+
+/* ---------- Router ---------- */
+function parseRoute(){
+  var hash=location.hash.replace(/^#/,"")||"/";
+  var qIndex=hash.indexOf("?");
+  var path=qIndex>=0?hash.slice(0,qIndex):hash;
+  var query={};
+  if(qIndex>=0)hash.slice(qIndex+1).split("&").forEach(function(pair){
+    var kv=pair.split("=");query[decodeURIComponent(kv[0])]=decodeURIComponent(kv.slice(1).join("=")||"");});
+  return {path:path,query:query,parts:path.split("/").filter(Boolean)};
+}
+var lastRouteKey="";
+function render(){
+  loadDB();applyTheme();
+  document.body.classList.remove("menu-open");
+  var r=parseRoute(),root=document.getElementById("root");
+  var routeKey=r.path;
+  if(routeKey!==lastRouteKey){listState={cat:"",q:"",page:1};adminListState={q:"",filter:""};lastRouteKey=routeKey;}
+  window.scrollTo(0,0);
+  /* Admin routes */
+  if(r.parts[0]==="admin"){
+    if(!isAdmin()){
+      root.innerHTML=publicShell("home",heroHTML()+
+        emptyState("Admin access ke liye login zaroori hai","Search mein apna hidden keyword likh kar login karein.","lock"));
+      bindShell();openAdminAuth();return;
+    }
+    setSession(); /* session refresh on activity */
+    var sub=r.parts[1]||"",id=r.parts[2]||"";
+    var title,desc,content,active=sub||"dashboard";
+    if(sub===""){title="Dashboard";desc="Website ka mukammal jaiza — posts, downloads, videos aur paigham.";content=pageAdminDashboard();}
+    else if(sub==="new-post"){title="Create New Post";desc="Nayi post likhein, preview dekhein aur publish karein.";content=pagePostEditor(null);}
+    else if(sub==="edit-post"){var p=DB.posts.filter(function(x){return x.id===id;})[0];
+      active="posts";title="Post Edit Karein";desc=p?p.title:"";
+      content=p?pagePostEditor(p):emptyState("Post nahi mili","Ye post maujood nahi hai.","layers");}
+    else if(sub==="posts"){title="Manage Posts";desc="Tamam posts — edit, publish, featured aur delete karein.";content=pageManagePosts();}
+    else if(sub==="new-download"){title="Create Download";desc="File upload karein ya external link dein.";content=pageDownloadEditor(null);}
+    else if(sub==="edit-download"){var d=DB.downloads.filter(function(x){return x.id===id;})[0];
+      active="downloads";title="Download Edit Karein";desc=d?d.name:"";
+      content=d?pageDownloadEditor(d):emptyState("Download nahi mila","Ye file maujood nahi hai.","download");}
+    else if(sub==="downloads"){title="Manage Downloads";desc="Tamam downloadable files manage karein.";content=pageManageDownloads();}
+    else if(sub==="new-video"){title="Add Video";desc="YouTube link dein, video website par chalegi.";content=pageVideoEditor(null);}
+    else if(sub==="edit-video"){var v=DB.videos.filter(function(x){return x.id===id;})[0];
+      active="videos";title="Video Edit Karein";desc=v?v.title:"";
+      content=v?pageVideoEditor(v):emptyState("Video nahi mili","Ye video maujood nahi hai.","video");}
+    else if(sub==="videos"){title="Manage Videos";desc="Tamam videos manage karein.";content=pageManageVideos();}
+    else if(sub==="categories"){title="Categories";desc="Unlimited categories banayein, edit aur delete karein.";content=pageAdminCategories();}
+    else if(sub==="media"){title="Media Library";desc="Images, documents, ZIP aur PDF files yahan rakhein.";content=pageAdminMedia();}
+    else if(sub==="settings"){title="Website Settings";desc="Logo, profile photo, colors, content aur social links.";content=pageAdminSettings();}
+    else if(sub==="security"){title="Security Settings";desc="Login sawal, jawab aur codes badlein.";content=pageAdminSecurity();}
+    else{title="Dashboard";desc="";content=pageAdminDashboard();active="dashboard";}
+    root.innerHTML=adminShell(active,title,desc,content);
+    bindAdminShell();
+    return;
+  }
+  /* Public routes */
+  var active="home",content="";
+  var p0=r.parts[0]||"",p1=r.parts[1]||"";
+  if(p0===""){active="home";content=pageHome();}
+  else if(p0==="new"){active="new";content=postsListPage("new");}
+  else if(p0==="all"){active="all";content=postsListPage("all");}
+  else if(p0==="featured"){active="all";content=postsListPage("featured");}
+  else if(p0==="popular"){active="popular";content=postsListPage("popular");}
+  else if(p0==="post"){active="all";content=pagePost(p1);}
+  else if(p0==="downloads"){active="downloads";content=pageDownloads();}
+  else if(p0==="download"){active="downloads";content=pageDownloadDetail(p1);}
+  else if(p0==="videos"){active="videos";content=pageVideos();}
+  else if(p0==="video"){active="videos";content=pageVideoDetail(p1);}
+  else if(p0==="ai-tools"){active="ai-tools";content=topicPage("ai-tools");}
+  else if(p0==="tutorials"){active="tutorials";content=topicPage("tutorials");}
+  else if(p0==="categories"){active="categories";content=pageCategories();}
+  else if(p0==="category"){active="categories";content=pageCategory(p1);}
+  else if(p0==="about"){active="about";content=pageAbout();}
+  else if(p0==="contact"){active="contact";content=pageContact();}
+  else if(p0==="privacy"||p0==="disclaimer"||p0==="terms"){active="";content=legalPage(p0);}
+  else if(p0==="search"){active="";content=pageSearch(r.query.q||"");}
+  else{active="";content=pageHeadHTML("Page <em>Nahi Mila</em>","Aap jis page ko dhoondh rahe hain wo maujood nahi hai.","404")+
+    emptyState("404 — Page nahi mila","Home page par wapas ja kar explore karein.","search")+
+    '<p style="text-align:center;margin-top:22px"><a class="btn primary" href="#/">Home Par Jayein</a></p>';}
+  root.innerHTML=publicShell(active,content);
+  bindShell();
+  if(p0==="new"||p0==="all"||p0==="featured"||p0==="popular")bindPostsList(p0);
+  if(p0==="downloads")bindListToolbar("dlSearch","dlCat");
+  if(p0==="videos")bindListToolbar("vidSearch","vidCat");
+}
+window.addEventListener("hashchange",render);
+loadDB();applyTheme();render();
+</script>
+</body>
+</html>
